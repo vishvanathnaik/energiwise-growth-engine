@@ -16,7 +16,7 @@ export default function Page() {
           <ul><li>Bearbeitung Ihrer Anfrage: Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen).</li><li>Ratgeber-Newsletter: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung, Double-Opt-in, jederzeit widerrufbar).</li><li>Nutzungsstatistik: nur nach Einwilligung (§ 25 TDDDG, Art. 6 Abs. 1 lit. a DSGVO).</li></ul>
           <h2>4. Speicherdauer</h2><p>Anfragen ohne Vertrag: Löschung nach 24 Monaten. Inaktive Newsletter-Kontakte: Löschung nach 18 Monaten ohne Interaktion nach vorheriger Erinnerung.</p>
           <h2>5. Ihre Rechte</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.</p>
-          <h2>6. Demo-Hinweis</h2><p>In dieser Demo werden Formulardaten ausschließlich lokal in einer Datei gespeichert; Tracking-Ereignisse verbleiben im Browser (localStorage).</p>
+          <h2>6. Demo-Hinweis</h2><p>In der Online-Demo werden Formulardaten nicht gespeichert; bei lokaler Ausführung nur in einer Datei auf dem eigenen Rechner; Tracking-Ereignisse verbleiben im Browser (localStorage).</p>
         </div>
       </Section>
     </>

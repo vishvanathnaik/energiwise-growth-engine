@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", locale: "de_DE", siteName: "EnergiWise", images: ["/og.png"] },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
-  robots: { index: true, follow: true },
+  robots: process.env.VERCEL ? { index: false, follow: false } : { index: true, follow: true },
 };
 
 export const viewport: Viewport = { themeColor: "#0B2A3C", width: "device-width", initialScale: 1 };

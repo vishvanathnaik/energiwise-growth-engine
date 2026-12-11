@@ -43,6 +43,8 @@ cd website && npm install && npm run dev        # http://localhost:3000
 
 Production build: `cd website && npm run build && npm start`.
 
+Hosted demo (Vercel): import the repository with **Root Directory `website`** (framework Next.js). When `VERCEL` is set, the lead API validates and scores but stores nothing, and the site is marked `noindex` because the company is fictional. Articles are read from `seo/articles` and bundled via `outputFileTracingIncludes`.
+
 ## Commands
 
 | Task | Command (from repo root) |

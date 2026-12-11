@@ -45,6 +45,10 @@ export async function POST(req: Request) {
     consent: { privacy: true, marketing: !!full.marketingConsent, recorded_at: new Date().toISOString(), text_version: "privacy-v1.0" },
     retention_delete_after_days: 730,
   };
+  // Hosted demo (e.g. Vercel): never store submissions from the public internet.
+  if (process.env.VERCEL || process.env.EW_DEMO_NO_STORE === "1") {
+    return NextResponse.json({ id, stored: false, score: scored.score, grade: scored.grade, label: scored.label, action: scored.action, segment: scored.segment, breakdown: scored.breakdown, firstName: full.firstName });
+  }
   try {
     const dir = path.join(process.cwd(), "data");
     await fs.mkdir(dir, { recursive: true });

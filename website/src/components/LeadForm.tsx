@@ -176,7 +176,7 @@ export function LeadForm({ source = "beratung", defaultInterest }: { source?: st
           {step < 3 ? "Weiter" : submitting ? "Wird gesendet…" : "Kostenlose Beratung anfragen"}
         </button>
       </div>
-      <p className="mt-4 text-xs text-slate">Unverbindlich. Kein Verkaufsdruck. Demo: Daten werden nur lokal in <code>website/data/leads.jsonl</code> gespeichert.</p>
+      <p className="mt-4 text-xs text-slate">Unverbindlich. Kein Verkaufsdruck. Demo: In der Online-Demo werden keine Daten gespeichert; lokal nur in <code>website/data/leads.jsonl</code>.</p>
     </form>
   );
 }
