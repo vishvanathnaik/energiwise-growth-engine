@@ -1,0 +1,12 @@
+object,internal_name,label,type,field_type,options,group,description
+contact,ew_segment,EnergiWise segment,enumeration,select,new_pv_family;independence;retrofit,energiwise,Set by routing rule segment_for() in automation/crm.py
+contact,ew_lead_score,EnergiWise lead score,number,number,,energiwise,0-100; fit+intent+behaviour; breakdown stored in ew_score_breakdown
+contact,ew_lead_grade,EnergiWise lead grade,enumeration,select,A;B;C;D,energiwise,A>=70 B>=50 C>=30 D<30 (automation/config/scoring_rules.json)
+contact,ew_score_breakdown,Score breakdown,string,textarea,,energiwise,Human-readable list of rules and points (transparency for sales and for access requests)
+contact,ew_interest,Interest,enumeration,select,pv_battery;battery_retrofit;ems;unsure,energiwise,From lead form step 1
+contact,ew_timeline,Timeline,enumeration,select,0_3;3_6;6_12;researching,energiwise,From lead form step 2
+contact,ew_utm_source,First-touch utm_source,string,text,,energiwise,Captured on landing; never overwritten
+contact,ew_utm_campaign,First-touch utm_campaign,string,text,,energiwise,Naming convention in paid-media/utm-tracking-plan.md
+contact,ew_marketing_consent,Marketing e-mail consent (DOI confirmed),bool,booleancheckbox,true;false,energiwise,Only true after double opt-in click; gates every marketing workflow
+contact,ew_consent_text_version,Consent text version,string,text,,energiwise,e.g. newsletter-v1.0 (proof of what the person agreed to)
+contact,ew_data_label,Data label,enumeration,select,SYNTHETIC;REAL,energiwise,Every demo record is SYNTHETIC; filter these out before any real use

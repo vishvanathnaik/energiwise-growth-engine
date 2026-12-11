@@ -1,0 +1,7 @@
+experiment_id,name,status,page_or_element,unit,primary_metric,baseline,baseline_source,mde_relative,n_per_arm,days,guardrails,planned_slot,owner
+EXP-01,Hero headline verifiable numbers vs independence,planned,hero on / + 3 segment LPs,session,lead_form_start / exposed sessions,0.057,synthetic Q1,0.25,4643,35,qualified share; bounce rate,roadmap wk 6-10,Growth
+EXP-02,Savings presentation single vs two-sided,planned,calculator result,calculator completer,lead_form_start / calculator completers,0.20,ASSUMPTION,0.25,1094,35,pv_battery interest share (20%); lead->booked,roadmap wk 6-10,Growth
+EXP-03,Verifiable proof block vs none,planned,service pages above first CTA,session,lead_form_start / exposed sessions,0.057,synthetic Q1,0.25,4643,56,time to first CTA; qualified share,Q2,Growth
+EXP-04,CTA Beratung buchen vs Persoenliche Rechnung anfordern,planned,all CTAs,user,lead_form_start / sessions,0.057,synthetic Q1,0.20,7104,35,booked per lead; form completion,Q2 after EXP-01,Growth
+EXP-05,Lead form 3 steps vs 2 steps,planned,lead form,form starter,generate_lead / lead_form_start,0.402,synthetic Q1,0.25,384,35,booked per starter (20%); invalid rate,roadmap wk 9 -> Q2,Growth + Sales Ops
+EXP-06,Pricing 3 packages vs guided recommendation,planned (usability first),/preise,session,lead_form_start / pricing sessions,0.057,synthetic Q1,0.30,3291,98,largest-package share; qualified share,after traffic x2,Growth + Product

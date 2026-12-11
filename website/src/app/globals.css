@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B2A3C;
+  --color-teal: #0E6B5C;
+  --color-teal-dark: #0A5145;
+  --color-amber: #F2A51A;
+  --color-sky: #E6F0F4;
+  --color-paper: #FAF8F3;
+  --color-ink: #1B2430;
+  --color-slate: #556270;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); }
+.tabular { font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 3px solid var(--color-teal); outline-offset: 2px; border-radius: 4px; }
+.on-dark :focus-visible { outline-color: var(--color-amber); }
+
+.skip-link { position: absolute; left: -9999px; top: 0; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: .5rem 1rem; }
+
+/* Article typography */
+.article { line-height: 1.7; font-size: 1.0625rem; overflow-wrap: anywhere; }
+.article .task-box { display: inline-block; width: 1.1em; color: var(--color-teal); }
+/* German compound words ("Energieentscheidungen") overflow large headings on 390 px screens */
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+.article h2 { font-size: 1.6rem; font-weight: 700; color: var(--color-navy); margin: 2.25rem 0 .75rem; line-height: 1.25; }
+.article h3 { font-size: 1.25rem; font-weight: 700; color: var(--color-navy); margin: 1.75rem 0 .5rem; }
+.article p { margin: 0 0 1rem; }
+.article ul, .article ol { margin: 0 0 1rem 1.25rem; }
+.article ul { list-style: disc; }
+.article ol { list-style: decimal; }
+.article li { margin: .25rem 0; }
+.article a { color: var(--color-teal); text-decoration: underline; text-underline-offset: 3px; }
+.article table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .95rem; display: block; overflow-x: auto; }
+.article th, .article td { border: 1px solid #d5dde2; padding: .5rem .75rem; text-align: left; vertical-align: top; }
+.article th { background: var(--color-sky); color: var(--color-navy); }
+.article blockquote { border-left: 4px solid var(--color-amber); background: #fff; padding: .75rem 1rem; margin: 1rem 0; border-radius: 0 8px 8px 0; }
+.article code { background: var(--color-sky); padding: .1rem .3rem; border-radius: 4px; font-size: .9em; }
+.article strong { color: var(--color-navy); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}

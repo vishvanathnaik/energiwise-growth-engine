@@ -1,0 +1,40 @@
+{
+  "_note": "SPECIFICATION ONLY. Not imported into, or connected to, any HubSpot portal. Mirrors the routing in automation/crm.py so a HubSpot admin can rebuild it 1:1 in the workflow editor.",
+  "workflows": [
+    {
+      "name": "EW | New educational lead | 5-mail nurture",
+      "enrollment": {"all": [{"property": "ew_marketing_consent", "operator": "is", "value": true},
+                             {"property": "ew_lead_grade", "operator": "is_any_of", "value": ["B", "C", "D"]},
+                             {"property": "lifecyclestage", "operator": "is", "value": "lead"}]},
+      "unenroll_when": ["ew_lead_grade becomes A", "meeting booked", "unsubscribed from 'EW Ratgeber' subscription type", "ew_marketing_consent becomes false"],
+      "actions": [
+        {"delay_days": 0, "send_email": "E1"}, {"delay_days": 3, "send_email": "E2"}, {"delay_days": 4, "send_email": "E3"},
+        {"delay_days": 5, "send_email": "E4"}, {"delay_days": 6, "send_email": "E5"},
+        {"branch": "ew_lead_grade == B", "then": {"create_task": {"priority": "MEDIUM", "due_business_days": 3, "title": "Advisor: personal check-in on preferred channel"}}}
+      ]
+    },
+    {
+      "name": "EW | High-intent consultation lead",
+      "enrollment": {"any": [{"property": "ew_lead_grade", "operator": "is", "value": "A"}, {"event": "meeting_booked"}]},
+      "actions": [
+        {"set_property": {"hs_lead_status": "OPEN_DEAL"}},
+        {"create_task": {"priority": "HIGH", "due_business_days": 1, "title": "Contact on preferred channel only; prepare PV vs PV+battery comparison"}},
+        {"if_meeting_booked": {"send_transactional": "T2", "timing": "24h before meeting"}},
+        {"delay_days": 3, "branch": "no meeting booked", "then": {"create_task": {"priority": "HIGH", "due_business_days": 1, "title": "Second attempt, then back to nurture"}}},
+        {"after_meeting": {"send_transactional": "T3", "delay_days": 2}}
+      ]
+    },
+    {
+      "name": "EW | Inactive lead re-engagement",
+      "enrollment": {"all": [{"property": "ew_marketing_consent", "operator": "is", "value": true},
+                             {"property": "hs_last_sales_activity_timestamp", "operator": "older_than_days", "value": 30},
+                             {"property": "hs_email_last_click_date", "operator": "older_than_days", "value": 30},
+                             {"property": "lifecyclestage", "operator": "is_not", "value": "customer"}]},
+      "actions": [
+        {"delay_days": 0, "send_email": "R1"}, {"delay_days": 14, "send_email": "R2"},
+        {"delay_days": 14, "branch": "no click / no booking", "then": {"set_property": {"ew_marketing_paused": true}, "remove_from_list": "EW Ratgeber"}}
+      ],
+      "privacy": "Pausing marketing does not delete data. Deletion follows the 24-month retention job (see automation/README.md)."
+    }
+  ]
+}

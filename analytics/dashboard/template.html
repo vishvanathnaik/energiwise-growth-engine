@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EnergiWise Marketing Dashboard — SYNTHETIC DATA</title>
+<style>
+.viz-root{color-scheme:light;--surface-0:#f6f7f8;--surface-1:#ffffff;--border:#e3e6ea;--grid:#eceef1;--text-primary:#191919;--text-secondary:#5f6368;
+ --brand:#0B2A3C;--accent:#F2A51A;--good:#0a7d33;--bad:#b3261e;
+ --series-1:#257de0;--series-2:#f47230;--series-3:#00b894;--series-4:#f2a600;--series-5:#ee7fac;--series-6:#008a17}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-0:#111213;--surface-1:#191919;--border:#2e3133;--grid:#2a2c2e;--text-primary:#efefef;--text-secondary:#9c9c9c;--good:#4cc46f;--bad:#f2867f;
+ --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--series-4:#d28e05;--series-5:#e24d8b;--series-6:#0aac23}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-0:#111213;--surface-1:#191919;--border:#2e3133;--grid:#2a2c2e;--text-primary:#efefef;--text-secondary:#9c9c9c;--good:#4cc46f;--bad:#f2867f;
+ --series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--series-4:#d28e05;--series-5:#e24d8b;--series-6:#0aac23}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.viz-root{background:var(--surface-0);color:var(--text-primary);min-height:100vh;padding:20px}
+.wrap{max-width:1280px;margin:0 auto}
+header.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+h1{font-size:22px;margin:0}
+.synthetic{background:var(--accent);color:#0B2A3C;font-weight:700;border-radius:6px;padding:6px 10px;font-size:13px}
+.note{color:var(--text-secondary);font-size:13px;margin:4px 0 16px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:16px}
+.filters label{font-size:12px;color:var(--text-secondary);display:flex;flex-direction:column;gap:4px}
+select,button{font:inherit;font-size:14px;padding:6px 10px;border-radius:6px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary)}
+button{cursor:pointer}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.tile .k{font-size:12px;color:var(--text-secondary)}
+.tile .v{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile .s{font-size:12px;color:var(--text-secondary);margin-top:2px}
+.tile .s.good{color:var(--good)} .tile .s.bad{color:var(--bad)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:16px;position:relative}
+.card h2{font-size:15px;margin:0 0 2px}
+.card .sub{font-size:12px;color:var(--text-secondary);margin:0 0 10px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--text-primary);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{fill:var(--text-secondary);font-size:11px;font-family:inherit}
+svg .val{fill:var(--text-primary)}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);box-shadow:0 4px 16px rgba(0,0,0,.15);border-radius:8px;padding:8px 10px;font-size:12px;display:none;z-index:10;max-width:260px}
+.tip b{font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--text-secondary);font-weight:600}
+.scroll{overflow-x:auto}
+.na{color:var(--text-secondary)}
+details summary{cursor:pointer;font-size:12px;color:var(--text-secondary);margin-top:6px}
+footer{font-size:12px;color:var(--text-secondary);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+<header class="top">
+  <div><h1>EnergiWise · Growth Marketing Dashboard</h1>
+  <p class="note" id="gen-note"></p></div>
+  <span class="synthetic" role="note">SYNTHETIC DATA — simulated, not real performance</span>
+</header>
+
+<div class="filters" role="group" aria-label="Dashboard filters">
+  <label>Region<select id="f-region"><option value="all">All regions</option><option value="bb-ber">Berlin/Brandenburg</option><option value="hh">Hamburg</option><option value="muc">Munich</option></select></label>
+  <label>Channel<select id="f-channel"><option value="all">All channels</option></select></label>
+  <label>Weeks<select id="f-weeks"><option value="13">All 13 weeks</option><option value="8">Last 8 weeks</option><option value="4">Last 4 weeks</option></select></label>
+  <button id="f-theme" type="button" aria-label="Toggle dark mode">Light / dark</button>
+</div>
+
+<section class="tiles" id="tiles" aria-label="KPI summary"></section>
+
+<div class="grid2">
+  <section class="card"><h2>Weekly leads by channel</h2><p class="sub">Stacked; hover a segment for values</p><div class="legend" id="lg-weekly"></div><div id="ch-weekly"></div>
+    <details><summary>Show data table</summary><div class="scroll" id="tb-weekly"></div></details></section>
+  <section class="card"><h2>Funnel: sessions → contracts</h2><p class="sub">Strict chain; rate = step ÷ previous step</p><div id="ch-funnel"></div>
+    <details><summary>Show data table</summary><div class="scroll" id="tb-funnel"></div></details></section>
+</div>
+<div class="grid2">
+  <section class="card"><h2>Paid campaigns: cost per consultation</h2><p class="sub">Lower is better · optimisation metric (not CPL)</p><div id="ch-camp"></div>
+    <details><summary>Show data table</summary><div class="scroll" id="tb-camp"></div></details></section>
+  <section class="card"><h2>Lead score calibration</h2><p class="sub">Lead → contract rate by grade (all regions/channels)</p><div id="ch-grade"></div>
+    <details><summary>Show data table</summary><div class="scroll" id="tb-grade"></div></details></section>
+</div>
+<section class="card"><h2>Channel performance</h2><p class="sub">“n/a” = metric undefined for this channel (no spend / impressions). Media CAC excludes non-media costs.</p><div class="scroll" id="tb-channel"></div></section>
+<footer>Formulas: see analytics/metric-definitions.md · Data: data/synthetic/ · Regenerate: <code>python3 analytics/run_analysis.py</code></footer>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+</div>
+<script>
+const DATA = /*__DATA__*/null;
+const CH = ["paid_search","paid_social","organic_search","email","referral","direct"]; // fixed order = fixed colour slot
+const CH_LABEL = {paid_search:"Paid search",paid_social:"Paid social",organic_search:"Organic search",email:"Email",referral:"Referral",direct:"Direct"};
+const color = c => `var(--series-${CH.indexOf(c)+1})`;
+const $ = id => document.getElementById(id);
+const fmt = {
+  eur: v => v==null||!isFinite(v) ? "n/a" : "€"+Math.round(v).toLocaleString("en-GB"),
+  eur2: v => v==null||!isFinite(v) ? "n/a" : "€"+v.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2}),
+  int: v => v==null ? "n/a" : Math.round(v).toLocaleString("en-GB"),
+  pct: (v,d=1) => v==null||!isFinite(v) ? "n/a" : (v*100).toFixed(d)+"%",
+};
+const div = (a,b) => (b && b>0 && a!=null) ? a/b : null;
+$("gen-note").textContent = DATA.generated_note;
+CH.forEach(c => { const o=document.createElement("option"); o.value=c; o.textContent=CH_LABEL[c]; $("f-channel").append(o); });
+
+const tip = $("tip");
+function showTip(e, html){ tip.innerHTML=html; tip.style.display="block"; const x=Math.min(e.clientX+14, innerWidth-270); tip.style.left=x+"px"; tip.style.top=(e.clientY+14)+"px"; }
+function hideTip(){ tip.style.display="none"; }
+const NS="http://www.w3.org/2000/svg";
+function el(tag, attrs={}, parent){ const n=document.createElementNS(NS,tag); for(const k in attrs) n.setAttribute(k,attrs[k]); if(parent) parent.append(n); return n; }
+function table(target, cols, rows){ $(target).innerHTML = `<table><thead><tr>${cols.map(c=>`<th scope="col">${c[0]}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>{const v=c[1](r);return `<td class="${v==='n/a'?'na':''}">${v}</td>`}).join("")}</tr>`).join("")}</tbody></table>`; }
+
+function filtered(){
+  const reg=$("f-region").value, chn=$("f-channel").value, nw=+$("f-weeks").value;
+  const weeks=[...new Set(DATA.rows.map(r=>r.week_start))].sort().slice(-nw);
+  return { rows: DATA.rows.filter(r => (reg==="all"||r.region===reg) && (chn==="all"||r.channel===chn) && weeks.includes(r.week_start)), weeks, isAll: reg==="all"&&chn==="all"&&nw===13 };
+}
+function sum(rows, k){ let s=0, any=false; for(const r of rows){ if(r[k]!=null){ s+=r[k]; any=true; } } return any? s : null; }
+
+function render(){
+  const {rows, weeks, isAll} = filtered();
+  const T = k => sum(rows,k);
+  const spend=T("spend"), leads=T("leads"), cb=T("cb"), c=T("c"), rev=T("rev");
+  const paidRows = rows.filter(r=>r.spend!=null);
+  const paidLeads = sum(paidRows,"leads"), paidCons=sum(paidRows,"cb"), paidC=sum(paidRows,"c");
+  const blended = isAll ? div(spend + DATA.nonmedia_total, c) : null;
+  const tiles = [
+    ["Media spend", fmt.eur(spend), "paid search + paid social"],
+    ["Leads", fmt.int(leads), `${fmt.pct(div(T("q"),leads),0)} qualified (score ≥ 60)`],
+    ["Consultations booked", fmt.int(cb), `${fmt.pct(div(cb,leads))} of leads`],
+    ["Contracts", fmt.int(c), `${fmt.pct(div(c,T("ch")))} of held consultations`],
+    ["Paid CPL", fmt.eur2(div(spend,paidLeads)), "spend ÷ paid-channel leads"],
+    ["Paid cost / consultation", fmt.eur(div(spend,paidCons)), "spend ÷ paid consultations"],
+    ["Media CAC (paid)", fmt.eur(div(spend,paidC)), "spend ÷ paid-channel contracts"],
+    ["Blended CAC", isAll ? fmt.eur(blended) : "n/a", isAll ? (blended<=DATA.targets.cac ? `✓ within €${DATA.targets.cac} target` : `▲ above €${DATA.targets.cac} target`) : "only for unfiltered view (non-media costs are not allocated)", isAll ? (blended<=DATA.targets.cac?"good":"bad") : ""],
+    ["Revenue (cohort)", fmt.eur(rev), "contract value of these leads"],
+  ];
+  $("tiles").innerHTML = tiles.map(t=>`<div class="tile"><div class="k">${t[0]}</div><div class="v">${t[1]}</div><div class="s ${t[3]||""}">${t[2]}</div></div>`).join("");
+
+  // ---- Weekly stacked bars
+  const chans = CH.filter(ch => rows.some(r=>r.channel===ch));
+  $("lg-weekly").innerHTML = chans.map(ch=>`<span><i style="background:${color(ch)}"></i>${CH_LABEL[ch]}</span>`).join("");
+  const W=560,H=260,m={l:36,r:8,t:8,b:26}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const wk = weeks.map(w=>({w, v: Object.fromEntries(chans.map(ch=>[ch, rows.filter(r=>r.week_start===w&&r.channel===ch).reduce((s,r)=>s+r.leads,0)]))}));
+  const maxV = Math.max(1, ...wk.map(x=>chans.reduce((s,ch)=>s+x.v[ch],0)));
+  const nice = Math.ceil(maxV/20)*20;
+  const svg=el("svg",{viewBox:`0 0 ${W} ${H}`,width:"100%",role:"img","aria-label":"Weekly leads by channel, stacked bar chart"});
+  for(let i=0;i<=4;i++){ const y=m.t+ih-ih*i/4; el("line",{x1:m.l,x2:W-m.r,y1:y,y2:y,stroke:"var(--grid)"},svg); el("text",{x:m.l-6,y:y+4,"text-anchor":"end"},svg).textContent=Math.round(nice*i/4); }
+  const bw = iw/wk.length;
+  wk.forEach((x,i)=>{ let y0=m.t+ih; const bx=m.l+i*bw+bw*0.18, w=bw*0.64;
+    chans.forEach((ch,ci)=>{ const v=x.v[ch]; if(!v) return; const h=ih*v/nice; y0-=h;
+      const isTop = chans.slice(ci+1).every(c2=>!x.v[c2]);
+      const r=el("rect",{x:bx,y:y0,width:w,height:Math.max(h-2,0.5),fill:color(ch),rx:isTop?3:0},svg);
+      r.addEventListener("mousemove",e=>showTip(e,`<div>Week of ${x.w}</div><div>${CH_LABEL[ch]}: <b>${v}</b> leads</div><div>Total: <b>${chans.reduce((s,c)=>s+x.v[c],0)}</b></div>`)); r.addEventListener("mouseleave",hideTip); });
+    if(i%2===0 || wk.length<=8) el("text",{x:bx+w/2,y:H-8,"text-anchor":"middle"},svg).textContent=x.w.slice(5);
+  });
+  $("ch-weekly").replaceChildren(svg);
+  table("tb-weekly",[["Week",r=>r.w],...chans.map(ch=>[CH_LABEL[ch],r=>r.v[ch]]),["Total",r=>chans.reduce((s,c)=>s+r.v[c],0)]], wk);
+
+  // ---- Funnel (single series, horizontal)
+  const steps=[["Sessions",T("sessions")],["Lead form starts",T("fs")],["Leads",leads],["Consultations booked",cb],["Consultations held",T("ch")],["Contracts",c]];
+  const FW=560, rowH=36, FH=steps.length*rowH+6, lab=150;
+  const fs=el("svg",{viewBox:`0 0 ${FW} ${FH}`,width:"100%",role:"img","aria-label":"Funnel bar chart from sessions to contracts"});
+  const fmax=steps[0][1]||1;
+  steps.forEach((s,i)=>{ const y=i*rowH+4; const w=Math.max(2,(FW-lab-120)*Math.sqrt(s[1]/fmax));
+    el("text",{x:0,y:y+19},fs).textContent=s[0];
+    const r=el("rect",{x:lab,y:y+4,width:w,height:rowH-12,rx:4,fill:"var(--series-1)"},fs);
+    const rate = i? div(s[1],steps[i-1][1]) : null;
+    const t=el("text",{x:lab+w+6,y:y+19,class:"val"},fs); t.textContent=`${fmt.int(s[1])}${i?"  ("+fmt.pct(rate)+")":""}`;
+    r.addEventListener("mousemove",e=>showTip(e,`<div>${s[0]}: <b>${fmt.int(s[1])}</b></div>${i?`<div>Step rate: <b>${fmt.pct(rate,2)}</b> of ${steps[i-1][0].toLowerCase()}</div>`:""}<div>From sessions: <b>${fmt.pct(div(s[1],fmax),3)}</b></div>`)); r.addEventListener("mouseleave",hideTip); });
+  el("text",{x:lab,y:FH-0,"font-size":"10"},fs).textContent="";
+  $("ch-funnel").replaceChildren(fs);
+  table("tb-funnel",[["Step",r=>r[0]],["Volume",r=>fmt.int(r[1])],["Step rate",(r)=>{const i=steps.indexOf(r);return i?fmt.pct(div(r[1],steps[i-1][1]),2):"—"}],["From sessions",r=>fmt.pct(div(r[1],fmax),3)]],steps);
+  const fnote = document.createElement("p"); fnote.className="sub"; fnote.textContent="Bar length uses a square-root scale so later steps stay visible; read exact values from labels.";
+  $("ch-funnel").append(fnote);
+
+  // ---- Campaign cost per consultation (single series)
+  const camps = Object.values(paidRows.reduce((a,r)=>{const k=r.campaign; a[k]=a[k]||{campaign:k,channel:r.channel,spend:0,clicks:0,impr:0,leads:0,q:0,cb:0,c:0}; for(const f of ["spend","clicks","impr","leads","q","cb","c"]) a[k][f]+=r[f]||0; return a;},{}))
+    .map(x=>({...x,cpc:div(x.spend,x.cb)})).sort((a,b)=>(a.cpc??1e9)-(b.cpc??1e9));
+  const CW=560, cr=30, CH2=Math.max(60,camps.length*cr+10), cl=250;
+  const cs=el("svg",{viewBox:`0 0 ${CW} ${CH2}`,width:"100%",role:"img","aria-label":"Cost per consultation by paid campaign"});
+  const cmax=Math.max(1,...camps.map(x=>x.cpc||0));
+  camps.forEach((x,i)=>{ const y=i*cr+4; el("text",{x:0,y:y+17},cs).textContent=x.campaign.replace("ew_","").slice(0,36);
+    const w=x.cpc? (CW-cl-70)*x.cpc/cmax : 0;
+    const r=el("rect",{x:cl,y:y+5,width:Math.max(w,1),height:cr-12,rx:4,fill:"var(--series-1)"},cs);
+    el("text",{x:cl+w+6,y:y+17,class:"val"},cs).textContent=x.cpc?fmt.eur(x.cpc):"n/a (0 consultations)";
+    r.addEventListener("mousemove",e=>showTip(e,`<div><b>${x.campaign}</b></div><div>Spend ${fmt.eur(x.spend)} · Leads ${x.leads}</div><div>Consultations ${x.cb} · Contracts ${x.c}</div><div>CPL ${fmt.eur2(div(x.spend,x.leads))} · Cost/consult <b>${fmt.eur(x.cpc)}</b></div>`)); r.addEventListener("mouseleave",hideTip); });
+  $("ch-camp").replaceChildren(camps.length? cs : Object.assign(document.createElement("p"),{className:"sub",textContent:"No paid campaigns in the current filter."}));
+  table("tb-camp",[["Campaign",r=>r.campaign],["Spend",r=>fmt.eur(r.spend)],["CTR",r=>fmt.pct(div(r.clicks,r.impr),2)],["CPC",r=>fmt.eur2(div(r.spend,r.clicks))],["Leads",r=>r.leads],["CPL",r=>fmt.eur2(div(r.spend,r.leads))],["Qualified %",r=>fmt.pct(div(r.q,r.leads),0)],["Consults",r=>r.cb],["Cost/consult",r=>fmt.eur(r.cpc)],["Contracts",r=>r.c],["Media CAC",r=>fmt.eur(div(r.spend,r.c))]],camps);
+
+  // ---- Grade calibration (single series)
+  const G=DATA.grades, GW=560, GH=200, gm={l:36,b:26,t:10};
+  const gs=el("svg",{viewBox:`0 0 ${GW} ${GH}`,width:"100%",role:"img","aria-label":"Lead to contract rate by lead grade"});
+  const gmax=Math.max(...G.map(g=>g.contracts/g.leads))*1.15;
+  for(let i=0;i<=3;i++){ const y=gm.t+(GH-gm.t-gm.b)*(1-i/3); el("line",{x1:gm.l,x2:GW,y1:y,y2:y,stroke:"var(--grid)"},gs); el("text",{x:gm.l-6,y:y+4,"text-anchor":"end"},gs).textContent=(gmax*i/3*100).toFixed(0)+"%"; }
+  const gbw=(GW-gm.l)/G.length;
+  G.forEach((g,i)=>{ const rate=g.contracts/g.leads, h=(GH-gm.t-gm.b)*rate/gmax, x=gm.l+i*gbw+gbw*0.25, y=GH-gm.b-h;
+    const r=el("rect",{x,y,width:gbw*0.5,height:h,rx:4,fill:"var(--series-1)"},gs);
+    el("text",{x:x+gbw*0.25,y:y-5,"text-anchor":"middle",class:"val"},gs).textContent=fmt.pct(rate);
+    el("text",{x:x+gbw*0.25,y:GH-8,"text-anchor":"middle"},gs).textContent=`Grade ${g.lead_grade} (n=${g.leads})`;
+    r.addEventListener("mousemove",e=>showTip(e,`<div>Grade ${g.lead_grade}: ${g.leads} leads</div><div>Consultations ${g.cons} · Contracts ${g.contracts}</div><div>Lead→contract <b>${fmt.pct(rate,1)}</b></div>`)); r.addEventListener("mouseleave",hideTip); });
+  $("ch-grade").replaceChildren(gs);
+  table("tb-grade",[["Grade",r=>r.lead_grade],["Leads",r=>r.leads],["Consultations",r=>r.cons],["Held",r=>r.held],["Contracts",r=>r.contracts],["Lead→consult",r=>fmt.pct(r.cons/r.leads)],["Lead→contract",r=>fmt.pct(r.contracts/r.leads)]],G);
+
+  // ---- Channel table
+  const byCh = chans.map(ch=>{ const rr=rows.filter(r=>r.channel===ch); const S=k=>sum(rr,k); return {ch,spend:S("spend"),impr:S("impr"),clicks:S("clicks"),sessions:S("sessions"),leads:S("leads"),q:S("q"),cb:S("cb"),c:S("c"),rev:S("rev")}; });
+  table("tb-channel",[["Channel",r=>`<i style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${color(r.ch)};margin-right:6px"></i>${CH_LABEL[r.ch]}`],["Spend",r=>fmt.eur(r.spend)],["Impr.",r=>fmt.int(r.impr)],["Clicks",r=>fmt.int(r.clicks)],["CTR",r=>fmt.pct(div(r.clicks,r.impr),2)],["CPC",r=>fmt.eur2(div(r.spend,r.clicks))],["CPM",r=>fmt.eur2(r.impr?1000*r.spend/r.impr:null)],["Sessions",r=>fmt.int(r.sessions)],["Leads",r=>fmt.int(r.leads)],["CVR",r=>fmt.pct(div(r.leads,r.sessions),2)],["CPL",r=>fmt.eur2(div(r.spend,r.leads))],["Qualified %",r=>fmt.pct(div(r.q,r.leads),0)],["Consults",r=>fmt.int(r.cb)],["Contracts",r=>fmt.int(r.c)],["Media CAC",r=>fmt.eur(div(r.spend,r.c))],["ROAS (rev.)",r=>{const v=div(r.rev,r.spend);return v==null?"n/a":v.toFixed(1)+"×"}]],byCh);
+}
+["f-region","f-channel","f-weeks"].forEach(id=>$(id).addEventListener("change",render));
+$("f-theme").addEventListener("click",()=>{ const d=document.documentElement; const cur=d.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"); d.dataset.theme = cur==="dark"?"light":"dark"; });
+render();
+</script>
+</body>
+</html>

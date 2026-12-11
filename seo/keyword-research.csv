@@ -1,0 +1,61 @@
+id,keyword,search_intent,funnel_stage,topic_cluster,recommended_landing_page,persona,relative_demand_est,competition_est,business_fit_1to3,priority_raw,priority_score_0to100,priority_tier,volume_source
+KW002,photovoltaik kosten einfamilienhaus,commercial,MOFU,Wirtschaftlichkeit,/preise,Katrin,high,high,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW005,photovoltaik rechner,transactional,MOFU,Wirtschaftlichkeit,/preise#rechner,Katrin,high,high,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW006,solaranlage mit speicher kosten,commercial,MOFU,Wirtschaftlichkeit,/preise,Katrin,high,high,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW016,stromspeicher kosten,commercial,MOFU,Stromspeicher,/stromspeicher,Katrin,high,high,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW017,batteriespeicher photovoltaik,commercial,MOFU,Stromspeicher,/stromspeicher,All,high,high,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW018,stromspeicher nachrüsten,commercial,BOFU,Stromspeicher,/speicher-nachruesten,Sabine,medium,medium,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW019,speicher nachrüsten alte pv anlage,commercial,BOFU,Stromspeicher,/speicher-nachruesten,Sabine,low,low,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW025,ausgeförderte pv anlage speicher,commercial,BOFU,Stromspeicher,/speicher-nachruesten,Sabine,low,low,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW029,energiemanagement photovoltaik,commercial,MOFU,Unabhängigkeit,/energiemanagement,Thomas,medium,medium,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW043,photovoltaik angebot vergleichen checkliste,commercial,BOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,Katrin,low,low,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW055,solarteur berlin spandau,transactional,BOFU,Lokal,/beratung,Sabine,low,low,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW056,photovoltaik falkensee,transactional,BOFU,Lokal,/fuer-familien,Katrin,low,low,3,9.0,100,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW001,lohnt sich photovoltaik 2026,informational,MOFU,Wirtschaftlichkeit,/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026,Katrin,high,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW004,solaranlage amortisation berechnen,informational,MOFU,Wirtschaftlichkeit,/preise#rechner,Katrin,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW007,einspeisevergütung 2026,informational,TOFU,Wirtschaftlichkeit,/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026,All,high,medium,2,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW015,lohnt sich ein stromspeicher,informational,MOFU,Stromspeicher,/ratgeber/stromspeicher-lohnt-sich,Katrin,high,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW020,stromspeicher größe berechnen,informational,MOFU,Stromspeicher,/ratgeber/stromspeicher-lohnt-sich,Katrin,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW023,ac gekoppelter speicher nachrüsten,informational,MOFU,Stromspeicher,/speicher-nachruesten,Sabine,low,low,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW024,eeg vergütung ausgelaufen was tun,informational,MOFU,Stromspeicher,/speicher-nachruesten,Sabine,low,low,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW027,autarkie eigenheim photovoltaik,informational,TOFU,Unabhängigkeit,/ratgeber/energieunabhaengigkeit-eigenheim,Thomas,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW030,pv überschussladen wallbox,informational,MOFU,Unabhängigkeit,/energiemanagement,Thomas,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW032,pv anlage e-auto laden,informational,MOFU,Unabhängigkeit,/unabhaengigkeit,Thomas,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW036,photovoltaik installation ablauf,informational,MOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,Katrin,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW037,dach für photovoltaik geeignet,informational,TOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,Katrin,medium,medium,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW049,solaranlage berlin,transactional,BOFU,Lokal,/beratung,Sabine,medium,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW050,photovoltaik brandenburg,transactional,BOFU,Lokal,/fuer-familien,Katrin,medium,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW052,solaranlage hamburg,transactional,BOFU,Lokal,/beratung,Thomas,medium,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW053,photovoltaik münchen,transactional,BOFU,Lokal,/unabhaengigkeit,Thomas,medium,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW058,photovoltaik beratung kostenlos,transactional,BOFU,Lokal,/beratung,All,medium,high,3,6.0,67,P1,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW012,solaranlage 8 kwp kosten,commercial,BOFU,Wirtschaftlichkeit,/preise,Katrin,low,medium,3,4.5,50,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW051,photovoltaik potsdam,transactional,BOFU,Lokal,/fuer-familien,Katrin,low,medium,3,4.5,50,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW054,stromspeicher berlin,transactional,BOFU,Lokal,/speicher-nachruesten,Sabine,low,medium,3,4.5,50,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW057,pv anlage landkreis münchen,transactional,BOFU,Lokal,/unabhaengigkeit,Thomas,low,medium,3,4.5,50,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW003,pv anlage kosten pro kwp,informational,MOFU,Wirtschaftlichkeit,/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026,Katrin,medium,high,3,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW008,einspeisevergütung abschaffung 2027,informational,TOFU,Wirtschaftlichkeit,/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026,All,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW009,pv anlage mehrwertsteuer 0 prozent,informational,MOFU,Wirtschaftlichkeit,/faq,Katrin,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW010,kfw 270 photovoltaik,informational,MOFU,Wirtschaftlichkeit,/preise,Katrin,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW011,photovoltaik finanzieren,commercial,MOFU,Wirtschaftlichkeit,/preise,Katrin,medium,high,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW014,solarspitzengesetz einfach erklärt,informational,TOFU,Wirtschaftlichkeit,/ratgeber/energieunabhaengigkeit-eigenheim,Thomas,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW021,lfp speicher sicherheit,informational,MOFU,Stromspeicher,/stromspeicher,Sabine,low,low,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW022,stromspeicher notstrom,informational,MOFU,Stromspeicher,/ratgeber/stromspeicher-lohnt-sich,Thomas,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW031,photovoltaik wärmepumpe kombinieren,informational,MOFU,Unabhängigkeit,/unabhaengigkeit,Thomas,medium,high,3,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW033,sg ready wärmepumpe photovoltaik,informational,MOFU,Unabhängigkeit,/energiemanagement,Thomas,low,low,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW035,unabhängig vom strompreis,informational,TOFU,Unabhängigkeit,/ratgeber/energieunabhaengigkeit-eigenheim,Thomas,low,low,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW039,zählerschrank photovoltaik kosten,informational,MOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,Katrin,low,low,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW040,solarpflicht dachsanierung,informational,TOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,All,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW042,ost west dach photovoltaik,informational,MOFU,Installation,/solaranlagen,Katrin,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW060,balkonkraftwerk oder pv anlage,informational,TOFU,Angrenzend,/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026,Katrin,medium,medium,2,4.0,44,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW013,photovoltaik eigenverbrauch berechnen,informational,MOFU,Wirtschaftlichkeit,/preise#rechner,Katrin,low,medium,3,3.0,33,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW028,autarkiegrad berechnen,informational,MOFU,Unabhängigkeit,/ratgeber/energieunabhaengigkeit-eigenheim,Thomas,low,medium,3,3.0,33,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW059,balkonkraftwerk mit speicher,commercial,MOFU,Angrenzend,/ratgeber,Renter,high,high,1,3.0,33,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW026,stromspeicher förderung 2026,informational,MOFU,Stromspeicher,/ratgeber/stromspeicher-lohnt-sich,All,medium,high,2,2.67,30,P2,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW034,dynamischer stromtarif mit pv und speicher,informational,MOFU,Unabhängigkeit,/energiemanagement,Thomas,low,medium,2,2.0,22,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW038,pv anlage anmelden marktstammdatenregister,informational,MOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,All,medium,medium,1,2.0,22,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW041,solarpflicht hamburg,informational,TOFU,Installation,/ratgeber/photovoltaik-installation-ablauf,All,low,medium,2,2.0,22,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW044,stromkosten senken haushalt,informational,TOFU,Energiesparen,/ratgeber/stromkosten-senken-haushalt,All,high,high,1,2.0,22,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW045,strompreis 2026,informational,TOFU,Energiesparen,/ratgeber/stromkosten-senken-haushalt,All,high,high,1,2.0,22,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW046,stromverbrauch 4 personen haushalt,informational,TOFU,Energiesparen,/ratgeber/stromkosten-senken-haushalt,Katrin,high,high,1,2.0,22,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW047,dynamischer stromtarif lohnt sich,informational,TOFU,Energiesparen,/ratgeber/stromkosten-senken-haushalt,Thomas,medium,high,1,1.33,15,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console
+KW048,strom sparen einfamilienhaus,informational,TOFU,Energiesparen,/ratgeber/stromkosten-senken-haushalt,All,medium,high,1,1.33,15,P3,NOT MEASURED - validate in Google Keyword Planner / Search Console

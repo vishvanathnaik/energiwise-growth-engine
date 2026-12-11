@@ -1,0 +1,10 @@
+data_label,region,segment,leads,qualified,consultations,contracts,revenue_eur,lead_to_contract
+SYNTHETIC,bb-ber,independence,93,50,29,2,71263.0,0.022
+SYNTHETIC,bb-ber,new_pv_family,240,120,75,7,121912.0,0.029
+SYNTHETIC,bb-ber,retrofit,142,85,45,5,42581.0,0.035
+SYNTHETIC,hh,independence,52,29,21,5,169233.0,0.096
+SYNTHETIC,hh,new_pv_family,93,47,31,3,48462.0,0.032
+SYNTHETIC,hh,retrofit,78,55,23,5,36113.0,0.064
+SYNTHETIC,muc,independence,50,24,17,2,84689.0,0.04
+SYNTHETIC,muc,new_pv_family,135,61,34,3,54445.0,0.022
+SYNTHETIC,muc,retrofit,103,58,38,7,57420.0,0.068

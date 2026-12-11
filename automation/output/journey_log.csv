@@ -1,0 +1,45 @@
+ts,contact_id,first_name,type,detail,scenario
+2027-01-11T09:00:00,C-36b3f64f1a,Sabine,form_submit,lp_retrofit,S3_inactive
+2027-01-11T09:00:00,C-36b3f64f1a,Sabine,email_sent,DOI,S3_inactive
+2027-01-11T09:00:00,C-36b3f64f1a,Sabine,journey_enter,new_educational,S3_inactive
+2027-01-11T09:20:00,C-36b3f64f1a,Sabine,double_opt_in_confirmed,,S3_inactive
+2027-01-11T17:00:00,C-36b3f64f1a,Sabine,email_sent,E1,S3_inactive
+2027-01-14T17:00:00,C-36b3f64f1a,Sabine,email_sent,E2,S3_inactive
+2027-01-18T17:00:00,C-36b3f64f1a,Sabine,email_sent,E3,S3_inactive
+2027-01-23T17:00:00,C-36b3f64f1a,Sabine,email_sent,E4,S3_inactive
+2027-01-29T17:00:00,C-36b3f64f1a,Sabine,email_sent,E5,S3_inactive
+2027-02-10T09:00:00,C-36b3f64f1a,Sabine,journey_enter,inactive_reengagement,S3_inactive
+2027-02-10T17:00:00,C-36b3f64f1a,Sabine,email_sent,R1,S3_inactive
+2027-02-24T17:00:00,C-36b3f64f1a,Sabine,email_sent,R2,S3_inactive
+2027-03-10T17:00:00,C-36b3f64f1a,Sabine,marketing_paused,no response to re-engagement; data kept until retention limit,S3_inactive
+2027-01-11T09:00:00,C-49690422f5,Katrin,form_submit,lp_family,S1_new_educational
+2027-01-11T09:00:00,C-49690422f5,Katrin,email_sent,DOI,S1_new_educational
+2027-01-11T09:00:00,C-49690422f5,Katrin,journey_enter,new_educational,S1_new_educational
+2027-01-11T09:20:00,C-49690422f5,Katrin,double_opt_in_confirmed,,S1_new_educational
+2027-01-11T17:00:00,C-49690422f5,Katrin,email_sent,E1,S1_new_educational
+2027-01-14T10:00:00,C-49690422f5,Katrin,email_click,,S1_new_educational
+2027-01-14T10:00:00,C-49690422f5,Katrin,calculator_complete,,S1_new_educational
+2027-01-14T17:00:00,C-49690422f5,Katrin,email_sent,E2,S1_new_educational
+2027-01-18T10:00:00,C-49690422f5,Katrin,email_click,,S1_new_educational
+2027-01-18T17:00:00,C-49690422f5,Katrin,email_sent,E3,S1_new_educational
+2027-01-23T17:00:00,C-49690422f5,Katrin,email_sent,E4,S1_new_educational
+2027-01-29T10:00:00,C-49690422f5,Katrin,email_click,,S1_new_educational
+2027-01-29T11:00:00,C-49690422f5,Katrin,consultation_booked,2027-02-01 17:30,S1_new_educational
+2027-01-29T11:00:00,C-49690422f5,Katrin,email_sent,T1,S1_new_educational
+2027-01-29T11:00:00,C-49690422f5,Katrin,journey_enter,high_intent_consultation,S1_new_educational
+2027-01-30T17:00:00,C-49690422f5,Katrin,email_sent,T2,S1_new_educational
+2027-02-08T17:00:00,C-49690422f5,Katrin,email_sent,T3,S1_new_educational
+2027-01-11T09:00:00,C-ccadacea51,Jonas,form_submit,beratung,S4_unsubscribe
+2027-01-11T09:00:00,C-ccadacea51,Jonas,email_sent,DOI,S4_unsubscribe
+2027-01-11T09:00:00,C-ccadacea51,Jonas,journey_enter,new_educational,S4_unsubscribe
+2027-01-11T09:20:00,C-ccadacea51,Jonas,double_opt_in_confirmed,,S4_unsubscribe
+2027-01-11T17:00:00,C-ccadacea51,Jonas,email_sent,E1,S4_unsubscribe
+2027-01-14T17:00:00,C-ccadacea51,Jonas,email_sent,E2,S4_unsubscribe
+2027-01-15T12:00:00,C-ccadacea51,Jonas,unsubscribe,,S4_unsubscribe
+2027-01-11T09:00:00,C-d6e4ec490c,Thomas,form_submit,lp_independence,S2_high_intent
+2027-01-11T09:00:00,C-d6e4ec490c,Thomas,journey_enter,high_intent_consultation,S2_high_intent
+2027-01-11T10:00:00,C-d6e4ec490c,Thomas,pricing_page_view,,S2_high_intent
+2027-01-12T11:00:00,C-d6e4ec490c,Thomas,consultation_booked,2027-01-15 17:30,S2_high_intent
+2027-01-12T11:00:00,C-d6e4ec490c,Thomas,email_sent,T1,S2_high_intent
+2027-01-12T17:00:00,C-d6e4ec490c,Thomas,email_sent,T2,S2_high_intent
+2027-01-21T17:00:00,C-d6e4ec490c,Thomas,email_sent,T3,S2_high_intent

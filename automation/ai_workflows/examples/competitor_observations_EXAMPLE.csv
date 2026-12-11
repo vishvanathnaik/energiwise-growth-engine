@@ -1,0 +1,6 @@
+competitor,url,audit_date,hero_headline,primary_cta,form_steps,form_fields,pricing_disclosure_1to5,financing_options,review_platform,review_count,review_rating,blog_topics,blog_cadence_per_month,google_ads_sample_headline,meta_ads_active_count,pagespeed_mobile,schema_types,local_landing_pages,notes
+Competitor A (EXAMPLE),https://example.invalid/a,2027-01-05,Example headline A,Angebot anfordern,2,6,2,yes,example-platform,1200,4.4,Kosten;Förderung,6,Example ad A,25,48,Organization;FAQPage,12,EXAMPLE DATA - invented to demonstrate the script; not about any real company
+Competitor B (EXAMPLE),https://example.invalid/b,2027-01-05,Example headline B,Jetzt beraten lassen,4,12,1,yes,example-platform,300,4.1,Technik,2,Example ad B,8,62,Organization,3,EXAMPLE DATA
+Competitor C (EXAMPLE),https://example.invalid/c,2027-01-05,Example headline C,Rückruf anfordern,3,9,3,no,example-platform,40,4.7,Ratgeber;Speicher,4,Example ad C,0,71,LocalBusiness;FAQPage,1,EXAMPLE DATA
+Competitor D (EXAMPLE),https://example.invalid/d,,,,,,,,,,,,,,,,,,TO COMPLETE
+EnergiWise (own site),http://localhost:3000,2027-01-05,Eigener Strom vom Dach. Mit Zahlen die Sie nachrechnen können.,Ersparnis berechnen,3,11,5,no,none,0,,Kosten;Speicher;Unabhängigkeit;Installation;Stromkosten,5,none (not launched),0,,Organization;FAQPage;Article,3,Own site: values from the local build; pagespeed not measured

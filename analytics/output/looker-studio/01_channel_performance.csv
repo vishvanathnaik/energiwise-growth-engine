@@ -1,0 +1,7 @@
+data_label,channel,spend_eur,impressions,clicks,sessions,leads,qualified_leads,consultations,contracts,revenue_eur,ctr,cpc_eur,cpm_eur,session_to_lead_cvr,cpl_eur,cost_per_qualified_lead_eur,cost_per_consultation_eur,media_cac_eur,roas_revenue
+SYNTHETIC,paid_search,36210.28,255956.0,11980.0,11021,480,314,165,21,413739.0,0.0468,3.02,141.47,0.0436,75.44,115.32,219.46,1724.0,11.43
+SYNTHETIC,paid_social,21457.73,2265322.0,25109.0,20259,256,98,69,11,151985.0,0.0111,0.85,9.47,0.0126,83.82,218.96,310.98,1951.0,7.08
+SYNTHETIC,organic_search,,,,7471,157,58,44,2,37137.0,,,,0.021,,,,,
+SYNTHETIC,direct,,,,2362,38,18,15,3,44247.0,,,,0.0161,,,,,
+SYNTHETIC,email,,,,1654,35,25,12,1,6030.0,,,,0.0212,,,,,
+SYNTHETIC,referral,,,,269,20,16,8,1,32980.0,,,,0.0743,,,,,

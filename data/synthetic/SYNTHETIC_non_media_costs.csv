@@ -1,0 +1,13 @@
+month,cost_type,channel,amount_eur,data_label
+2027-01,seo_content_production,organic_search,3600,SYNTHETIC
+2027-01,crm_email_tooling,email,900,SYNTHETIC
+2027-01,testing_and_creative,all,2100,SYNTHETIC
+2027-02,seo_content_production,organic_search,3600,SYNTHETIC
+2027-02,crm_email_tooling,email,900,SYNTHETIC
+2027-02,testing_and_creative,all,2100,SYNTHETIC
+2027-03,seo_content_production,organic_search,3600,SYNTHETIC
+2027-03,crm_email_tooling,email,900,SYNTHETIC
+2027-03,testing_and_creative,all,2100,SYNTHETIC
+2027-01,referral_rewards,referral,0,SYNTHETIC
+2027-02,referral_rewards,referral,0,SYNTHETIC
+2027-03,referral_rewards,referral,500,SYNTHETIC

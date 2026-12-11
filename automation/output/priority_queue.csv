@@ -1,0 +1,110 @@
+priority,due_at,type,grade,score,segment,first_name,region,contact_preference,note,contact_id
+P1,2027-01-12T09:00:00,contact_via_phone,A,99,independence,Thomas,muc,phone,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-d6e4ec490c
+P1,2027-02-01T11:00:00,contact_via_email,A,88,new_pv_family,Katrin,bb-ber,email,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-49690422f5
+P1,2027-02-02T17:00:00,second_attempt_preferred_channel,A,88,new_pv_family,Katrin,bb-ber,email,"No booking after 3 days; one more attempt, then nurture",C-49690422f5
+P1,2027-01-18T06:00:00,contact_via_video,A,79,retrofit,Synth074,muc,video,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-26a35a4d26
+P1,2027-01-20T17:00:00,second_attempt_preferred_channel,A,79,retrofit,Synth074,muc,video,"No booking after 3 days; one more attempt, then nurture",C-26a35a4d26
+P1,2027-01-18T07:00:00,contact_via_email,A,77,new_pv_family,Synth104,bb-ber,email,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-ca380fdb5a
+P1,2027-01-20T12:00:00,contact_via_email,A,77,new_pv_family,Synth025,bb-ber,email,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-c05804c5f3
+P1,2027-01-21T09:00:00,contact_via_phone,A,77,independence,Synth064,hh,phone,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-898f669ea1
+P1,2027-01-21T17:00:00,second_attempt_preferred_channel,A,77,new_pv_family,Synth104,bb-ber,email,"No booking after 3 days; one more attempt, then nurture",C-ca380fdb5a
+P1,2027-01-25T17:00:00,second_attempt_preferred_channel,A,77,new_pv_family,Synth025,bb-ber,email,"No booking after 3 days; one more attempt, then nurture",C-c05804c5f3
+P1,2027-01-25T17:00:00,second_attempt_preferred_channel,A,77,independence,Synth064,hh,phone,"No booking after 3 days; one more attempt, then nurture",C-898f669ea1
+P1,2027-01-18T10:00:00,contact_via_phone,A,75,independence,Synth100,hh,phone,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-1e8671b93d
+P1,2027-01-19T17:00:00,second_attempt_preferred_channel,A,75,independence,Synth100,hh,phone,"No booking after 3 days; one more attempt, then nurture",C-1e8671b93d
+P1,2027-01-21T22:00:00,contact_via_phone,A,75,retrofit,Synth102,bb-ber,phone,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-c8d10526e0
+P1,2027-01-25T17:00:00,second_attempt_preferred_channel,A,75,retrofit,Synth102,bb-ber,phone,"No booking after 3 days; one more attempt, then nurture",C-c8d10526e0
+P1,2027-01-25T19:00:00,contact_via_phone,A,74,retrofit,Synth101,hh,phone,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-ab52bad907
+P1,2027-01-25T21:00:00,contact_via_email,A,74,retrofit,Synth048,muc,email,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-947b463e9a
+P1,2027-01-27T17:00:00,second_attempt_preferred_channel,A,74,retrofit,Synth101,hh,phone,"No booking after 3 days; one more attempt, then nurture",C-ab52bad907
+P1,2027-01-27T17:00:00,second_attempt_preferred_channel,A,74,retrofit,Synth048,muc,email,"No booking after 3 days; one more attempt, then nurture",C-947b463e9a
+P1,2027-01-25T16:00:00,contact_via_email,A,73,retrofit,Synth049,hh,email,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-756015f6ca
+P1,2027-01-26T17:00:00,second_attempt_preferred_channel,A,73,retrofit,Synth049,hh,email,"No booking after 3 days; one more attempt, then nurture",C-756015f6ca
+P1,2027-01-26T01:00:00,contact_via_phone,A,71,independence,Synth031,muc,phone,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-2366eb3831
+P1,2027-01-29T17:00:00,second_attempt_preferred_channel,A,71,independence,Synth031,muc,phone,"No booking after 3 days; one more attempt, then nurture",C-2366eb3831
+P1,2027-01-18T04:00:00,contact_via_email,A,70,independence,Synth037,bb-ber,email,Grade A / booked: contact on preferred channel only; prepare PV vs PV+battery comparison,C-265749fbc8
+P1,2027-01-19T17:00:00,second_attempt_preferred_channel,A,70,independence,Synth037,bb-ber,email,"No booking after 3 days; one more attempt, then nurture",C-265749fbc8
+P2,2027-01-14T09:00:00,advisor_review,A,88,new_pv_family,Katrin,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-49690422f5
+P2,2027-01-26T01:00:00,advisor_review,A,72,retrofit,Synth033,muc,video,Grade B: review & offer consultation on preferred channel,C-2535fe08eb
+P2,2027-01-27T20:00:00,advisor_review,A,72,new_pv_family,Synth076,muc,video,Grade B: review & offer consultation on preferred channel,C-ee795f86b6
+P2,2027-01-27T17:00:00,advisor_review,A,71,new_pv_family,Synth058,muc,email,Grade B: review & offer consultation on preferred channel,C-6c8defc8f9
+P2,2027-01-19T19:00:00,advisor_review,A,70,independence,Synth047,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-cee6242688
+P2,2027-01-20T10:00:00,advisor_review,A,70,retrofit,Synth089,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-8059eff558
+P2,2027-01-28T07:00:00,advisor_review,A,70,independence,Synth095,muc,video,Grade B: review & offer consultation on preferred channel,C-b8528b66d3
+P2,2027-01-20T02:00:00,advisor_review,B,69,retrofit,Synth004,hh,video,Grade B: review & offer consultation on preferred channel,C-3328aee8bc
+P2,2027-01-21T00:00:00,advisor_review,B,69,retrofit,Synth067,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-48aa6be451
+P2,2027-01-21T10:00:00,advisor_review,B,69,new_pv_family,Synth080,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-4ecc73d96d
+P2,2027-01-26T17:00:00,advisor_review,B,69,retrofit,Synth113,muc,email,Grade B: review & offer consultation on preferred channel,C-0e73445173
+P2,2027-01-27T01:00:00,advisor_review,B,69,retrofit,Synth036,muc,video,Grade B: review & offer consultation on preferred channel,C-6bbd390094
+P2,2027-01-27T21:00:00,advisor_review,B,69,retrofit,Synth065,hh,video,Grade B: review & offer consultation on preferred channel,C-c77b293799
+P2,2027-01-15T15:00:00,advisor_review,B,68,independence,Synth077,hh,email,Grade B: review & offer consultation on preferred channel,C-98195d809d
+P2,2027-01-19T21:00:00,advisor_review,B,68,new_pv_family,Synth061,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-8289ecab6e
+P2,2027-01-20T12:00:00,advisor_review,B,68,retrofit,Synth054,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-4fb756202f
+P2,2027-01-18T11:00:00,advisor_review,B,67,new_pv_family,Synth096,muc,email,Grade B: review & offer consultation on preferred channel,C-3ffc117bc3
+P2,2027-01-19T02:00:00,advisor_review,B,67,new_pv_family,Synth059,hh,email,Grade B: review & offer consultation on preferred channel,C-5589a79e0d
+P2,2027-01-26T11:00:00,advisor_review,B,67,new_pv_family,Synth088,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-218e58a124
+P2,2027-01-26T17:00:00,advisor_review,B,67,new_pv_family,Synth056,muc,email,Grade B: review & offer consultation on preferred channel,C-4b8bca7609
+P2,2027-01-15T15:00:00,advisor_review,B,66,independence,Synth116,muc,email,Grade B: review & offer consultation on preferred channel,C-dffd21d222
+P2,2027-01-15T23:00:00,advisor_review,B,66,new_pv_family,Synth106,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-81c654686f
+P2,2027-01-18T07:00:00,advisor_review,B,66,new_pv_family,Synth019,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-0e315d3a03
+P2,2027-01-22T02:00:00,advisor_review,B,66,new_pv_family,Synth052,hh,video,Grade B: review & offer consultation on preferred channel,C-e29eae8e35
+P2,2027-01-25T19:00:00,advisor_review,B,66,retrofit,Synth107,hh,phone,Grade B: review & offer consultation on preferred channel,C-183f997634
+P2,2027-01-27T04:00:00,advisor_review,B,66,new_pv_family,Synth027,muc,email,Grade B: review & offer consultation on preferred channel,C-1debcb4236
+P2,2027-01-27T16:00:00,advisor_review,B,66,retrofit,Synth087,bb-ber,video,Grade B: review & offer consultation on preferred channel,C-57e68e7ae0
+P2,2027-01-27T19:00:00,advisor_review,B,66,independence,Synth016,muc,email,Grade B: review & offer consultation on preferred channel,C-64296314a4
+P2,2027-01-14T10:00:00,advisor_review,B,65,new_pv_family,Synth119,hh,email,Grade B: review & offer consultation on preferred channel,C-61dc2cc255
+P2,2027-01-18T19:00:00,advisor_review,B,65,retrofit,Synth029,muc,phone,Grade B: review & offer consultation on preferred channel,C-e68f9f2318
+P2,2027-01-26T03:00:00,advisor_review,B,65,retrofit,Synth010,muc,phone,Grade B: review & offer consultation on preferred channel,C-7e0a6ef122
+P2,2027-01-26T17:00:00,advisor_review,B,65,new_pv_family,Synth083,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-f6dfb49a9d
+P2,2027-01-27T13:00:00,advisor_review,B,64,independence,Synth086,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-c1dee8ddde
+P2,2027-01-28T00:00:00,advisor_review,B,64,independence,Synth041,muc,video,Grade B: review & offer consultation on preferred channel,C-694f2ef13e
+P2,2027-01-18T08:00:00,advisor_review,B,63,new_pv_family,Synth111,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-a9507878d4
+P2,2027-01-19T15:00:00,advisor_review,B,63,retrofit,Synth021,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-b16a7539da
+P2,2027-01-15T16:00:00,advisor_review,B,62,new_pv_family,Synth097,muc,email,Grade B: review & offer consultation on preferred channel,C-905397a38f
+P2,2027-01-14T10:00:00,advisor_review,B,60,new_pv_family,Synth034,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-ec66bd2b5d
+P2,2027-01-15T21:00:00,advisor_review,B,60,new_pv_family,Synth081,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-8a376257d6
+P2,2027-01-20T14:00:00,advisor_review,B,60,new_pv_family,Synth044,muc,email,Grade B: review & offer consultation on preferred channel,C-20827966de
+P2,2027-01-15T01:00:00,advisor_review,B,59,new_pv_family,Synth079,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-29b61241c4
+P2,2027-01-18T15:00:00,advisor_review,B,59,independence,Synth038,hh,email,Grade B: review & offer consultation on preferred channel,C-556ad41c93
+P2,2027-01-20T22:00:00,advisor_review,B,59,retrofit,Synth053,hh,email,Grade B: review & offer consultation on preferred channel,C-4795f401fe
+P2,2027-01-27T03:00:00,advisor_review,B,59,new_pv_family,Synth050,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-7d153377f4
+P2,2027-01-28T05:00:00,advisor_review,B,59,retrofit,Synth068,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-f757275153
+P2,2027-01-20T00:00:00,advisor_review,B,58,new_pv_family,Synth012,outside,video,Grade B: review & offer consultation on preferred channel,C-8103f142b7
+P2,2027-01-26T12:00:00,advisor_review,B,58,new_pv_family,Synth060,bb-ber,video,Grade B: review & offer consultation on preferred channel,C-9787aab705
+P2,2027-01-19T10:00:00,advisor_review,B,57,independence,Synth011,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-eaa8f77545
+P2,2027-01-20T17:00:00,advisor_review,B,57,new_pv_family,Synth040,muc,email,Grade B: review & offer consultation on preferred channel,C-7d51fcbc3c
+P2,2027-01-27T08:00:00,advisor_review,B,57,new_pv_family,Synth082,outside,phone,Grade B: review & offer consultation on preferred channel,C-45cc754fb3
+P2,2027-01-27T11:00:00,advisor_review,B,57,independence,Synth006,muc,video,Grade B: review & offer consultation on preferred channel,C-8c912b0148
+P2,2027-01-14T16:00:00,advisor_review,B,56,new_pv_family,Synth110,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-a92bd26483
+P2,2027-01-15T09:00:00,advisor_review,B,56,new_pv_family,Synth020,outside,phone,Grade B: review & offer consultation on preferred channel,C-4859abc053
+P2,2027-01-19T08:00:00,advisor_review,B,56,new_pv_family,Synth013,muc,phone,Grade B: review & offer consultation on preferred channel,C-70dfceefd9
+P2,2027-01-26T08:00:00,advisor_review,B,56,retrofit,Synth026,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-0a32ce0115
+P2,2027-01-27T21:00:00,advisor_review,B,56,retrofit,Synth085,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-caa6fe1ac2
+P2,2027-01-15T01:00:00,advisor_review,B,55,retrofit,Synth002,muc,video,Grade B: review & offer consultation on preferred channel,C-49e1eb17b1
+P2,2027-01-15T13:00:00,advisor_review,B,55,new_pv_family,Synth001,hh,phone,Grade B: review & offer consultation on preferred channel,C-1ea727f029
+P2,2027-01-18T09:00:00,advisor_review,B,55,retrofit,Synth090,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-f1744925ef
+P2,2027-01-22T08:00:00,advisor_review,B,55,new_pv_family,Synth046,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-9486323d2b
+P2,2027-01-22T14:00:00,advisor_review,B,55,new_pv_family,Synth024,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-3827ddb2a1
+P2,2027-01-19T08:00:00,advisor_review,B,54,independence,Synth103,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-0a332a1a79
+P2,2027-01-21T07:00:00,advisor_review,B,54,new_pv_family,Synth000,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-67f3f974da
+P2,2027-01-22T08:00:00,advisor_review,B,54,independence,Synth069,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-055df38c50
+P2,2027-01-27T07:00:00,advisor_review,B,54,new_pv_family,Synth063,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-665329f6a7
+P2,2027-01-28T02:00:00,advisor_review,B,54,new_pv_family,Synth009,bb-ber,video,Grade B: review & offer consultation on preferred channel,C-10f6149c94
+P2,2027-01-14T18:00:00,advisor_review,B,53,retrofit,Synth051,muc,video,Grade B: review & offer consultation on preferred channel,C-f222b91f41
+P2,2027-01-19T07:00:00,advisor_review,B,53,retrofit,Synth018,muc,email,Grade B: review & offer consultation on preferred channel,C-7f658d3808
+P2,2027-01-20T00:00:00,advisor_review,B,52,new_pv_family,Synth062,muc,video,Grade B: review & offer consultation on preferred channel,C-22eac9d645
+P2,2027-01-27T04:00:00,advisor_review,B,52,retrofit,Synth073,outside,video,Grade B: review & offer consultation on preferred channel,C-d680ab92ec
+P2,2027-01-27T08:00:00,advisor_review,B,52,new_pv_family,Synth043,muc,video,Grade B: review & offer consultation on preferred channel,C-e14ca362c6
+P2,2027-01-27T19:00:00,advisor_review,B,52,new_pv_family,Synth030,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-9842eb4a6a
+P2,2027-01-25T13:00:00,advisor_review,B,51,new_pv_family,Synth091,outside,email,Grade B: review & offer consultation on preferred channel,C-89896c190d
+P2,2027-01-18T01:00:00,advisor_review,B,50,new_pv_family,Synth055,muc,email,Grade B: review & offer consultation on preferred channel,C-f763c0a7eb
+P2,2027-01-14T14:00:00,advisor_review,C,49,retrofit,Synth028,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-b74837c6ff
+P2,2027-01-15T18:00:00,advisor_review,C,49,new_pv_family,Synth005,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-f8e0e95140
+P2,2027-01-26T15:00:00,advisor_review,C,49,retrofit,Synth114,muc,phone,Grade B: review & offer consultation on preferred channel,C-57b03b7bfb
+P2,2027-01-14T09:00:00,advisor_review,C,48,retrofit,Sabine,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-36b3f64f1a
+P2,2027-01-26T05:00:00,advisor_review,C,48,new_pv_family,Synth105,bb-ber,phone,Grade B: review & offer consultation on preferred channel,C-4f67b93868
+P2,2027-01-27T09:00:00,advisor_review,C,48,retrofit,Synth070,muc,video,Grade B: review & offer consultation on preferred channel,C-dc05b8b0a7
+P2,2027-01-21T02:00:00,advisor_review,C,44,retrofit,Synth007,hh,email,Grade B: review & offer consultation on preferred channel,C-9c6c0d4ee9
+P2,2027-01-27T08:00:00,advisor_review,C,44,independence,Synth014,bb-ber,video,Grade B: review & offer consultation on preferred channel,C-340f4d84f5
+P2,2027-01-20T15:00:00,advisor_review,C,42,retrofit,Synth032,bb-ber,video,Grade B: review & offer consultation on preferred channel,C-f2122aa2fa
+P2,2027-01-27T00:00:00,advisor_review,C,40,new_pv_family,Synth008,bb-ber,email,Grade B: review & offer consultation on preferred channel,C-5b66615587

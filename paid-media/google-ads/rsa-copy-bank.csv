@@ -1,0 +1,42 @@
+Set,Type,Text,Chars,Limit,Pin,Message pillar
+core,Headline,Solaranlage mit Speicher,24,30,Pin pos.1,Offer/Product
+core,Headline,Ersparnis selbst berechnen,26,30,,Transparency
+core,Headline,Alle Annahmen sichtbar,22,30,,Transparency
+core,Headline,Preise offen pro Posten,23,30,,Transparency
+core,Headline,Ohne Verkaufsdruck beraten,26,30,,Offer/Product
+core,Headline,Kostenlose Beratung buchen,26,30,,Offer/Product
+core,Headline,PV für Berlin & Brandenburg,27,30,,Offer/Product
+core,Headline,0 % MwSt. auf PV & Speicher,27,30,,Offer/Product
+core,Headline,Strom selbst nutzen,19,30,,Transparency
+core,Headline,Mit/ohne Speicher gerechnet,27,30,,Offer/Product
+core,Headline,Zertifizierte Fachbetriebe,26,30,,Reliability
+core,Headline,Angebot mit Einzelposten,24,30,,Transparency
+core,Headline,Kein Anruf ohne Terminwahl,26,30,,Reliability
+core,Headline,Speicher ehrlich bewertet,25,30,,Transparency
+core,Headline,Planbare Energiekosten,22,30,,Offer/Product
+core,Headline,Mehr eigenen Strom nutzen,25,30,,Independence
+core,Headline,Video-Beratung in 30 Min.,25,30,,Offer/Product
+core,Headline,Rechner mit Quellen,19,30,,Transparency
+core,Description,"Rechnen Sie Ertrag, Eigenverbrauch und Amortisation selbst – jede Annahme mit Quelle.",85,90,,Transparency
+core,Description,"Schriftliches Angebot mit Einzelposten: Gerüst, Zählerschrank, Anmeldung inklusive.",83,90,,Transparency
+core,Description,"Wir zeigen auch, wo sich ein Speicher langsamer rechnet. Sie entscheiden in Ruhe.",81,90,,Independence
+core,Description,Kostenlose 30-Minuten-Beratung per Video oder Telefon – zu Ihrem Wunschtermin.,78,90,,Offer/Product
+retrofit,Headline,Speicher nachrüsten,19,30,Pin pos.1,Offer/Product
+retrofit,Headline,Für bestehende PV-Anlagen,25,30,,Offer/Product
+retrofit,Headline,Gratis Kompatibilitäts-Check,28,30,,Offer/Product
+retrofit,Headline,Mehr eigenen Strom behalten,27,30,,Independence
+retrofit,Headline,EEG-Vergütung läuft aus?,24,30,,Offer/Product
+retrofit,Headline,Speicher ehrlich gerechnet,26,30,,Transparency
+retrofit,Headline,Kein Anruf ohne Terminwahl,26,30,,Reliability
+retrofit,Headline,Angebot klar und schriftlich,28,30,,Reliability
+retrofit,Headline,Zertifizierte Fachbetriebe,26,30,,Reliability
+retrofit,Headline,LFP-Speicher vom Fachbetrieb,28,30,,Reliability
+retrofit,Headline,Beratung ohne Zeitdruck,23,30,,Reliability
+retrofit,Headline,"Berlin, Hamburg, München",24,30,,Offer/Product
+retrofit,Headline,Wechselrichter-Check inklusive,30,30,,Offer/Product
+retrofit,Headline,Eigenversorgung erhöhen,23,30,,Independence
+retrofit,Headline,Jetzt Check anfragen,20,30,,Offer/Product
+retrofit,Description,"Wir prüfen Wechselrichter, Zählerschrank und Platz – kostenlos und unverbindlich.",81,90,,Offer/Product
+retrofit,Description,Nach Ende der EEG-Vergütung wird selbst genutzter Strom besonders wertvoll.,75,90,,Transparency
+retrofit,Description,Ehrlich gerechnet: Was ein Speicher bringt und wie lange er zur Amortisation braucht.,85,90,,Offer/Product
+retrofit,Description,Rückruf nur zu Ihrem Wunschtermin. Angehörige können gern teilnehmen.,69,90,,Offer/Product

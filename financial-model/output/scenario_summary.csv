@@ -1,0 +1,4 @@
+scenario,spend,leads,consultations_held,net_contracts_in_year,installs,revenue_recognised,gross_profit,contribution_recognised,backlog_end,contracted_value_in_year,cac_calendar,cohort_contracts,cac_cohort,gp_per_contract,gp_to_cac,cohort_contribution
+conservative,360000,3114.4,622.9,66.1,46.6,722303.6,158906.8,-201093.2,0.0,1024761.7,5445.2,78.5,4587.0,3410.0,0.7,-92374.0
+base,360000,4271.8,1125.6,194.8,157.5,2740755.3,740003.9,380003.9,0.0,3389835.8,1847.9,211.6,1701.2,4698.0,2.8,634170.6
+optimistic,360000,5427.6,1709.7,376.9,263.5,5005822.1,1601863.1,1241863.1,38.6,7161379.3,955.1,410.3,877.3,6080.0,6.9,2134805.8

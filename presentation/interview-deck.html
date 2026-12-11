@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EnergiWise — 5-minute interview presentation</title>
+<style>
+:root{--navy:#0B2A3C;--teal:#0E6B5C;--amber:#F2A51A;--sky:#E6F0F4;--paper:#FAF8F3;--ink:#1B2430;--slate:#556270}
+*{box-sizing:border-box}
+html,body{margin:0;background:#d9dee3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink)}
+.slide{width:1280px;height:720px;margin:24px auto;background:var(--paper);position:relative;overflow:hidden;padding:56px 64px;page-break-after:always;break-after:page}
+@media print{html,body{background:none}.slide{margin:0}@page{size:1280px 720px;margin:0}}
+.kicker{font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:700;margin:0 0 10px}
+h1{font-size:46px;line-height:1.1;margin:0 0 18px;color:var(--navy)}
+h2{font-size:36px;line-height:1.15;margin:0 0 22px;color:var(--navy)}
+p,li{font-size:21px;line-height:1.45}
+ul{margin:0;padding-left:24px}li{margin:0 0 8px}
+.foot{position:absolute;left:64px;right:64px;bottom:22px;display:flex;justify-content:space-between;font-size:13px;color:var(--slate)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.img{width:100%;border-radius:10px;border:1px solid #cfd8de;display:block}
+.stat{background:#fff;border-radius:12px;padding:16px 20px;border-left:6px solid var(--teal)}
+.stat b{display:block;font-size:34px;color:var(--navy)}.stat span{font-size:16px;color:var(--slate)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.note{background:var(--sky);border-radius:10px;padding:12px 16px;font-size:16px;color:var(--ink)}
+.title{background:var(--navy);color:#fff}.title h1{color:#fff;font-size:56px}.title .kicker{color:var(--amber)}.title p{color:#dbe6ec}
+.tag{display:inline-block;background:var(--amber);color:var(--navy);font-weight:700;border-radius:6px;padding:4px 10px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:18px}td,th{padding:9px 10px;border-bottom:1px solid #d5dde2;text-align:left}th{color:var(--slate);font-weight:600}
+</style>
+</head>
+<body>
+
+<section class="slide title">
+  <p class="kicker">Portfolio project · fictional company · synthetic data</p>
+  <h1>Growing a residential-solar start-up<br>on numbers customers can check</h1>
+  <p style="max-width:860px">An end-to-end growth marketing engine for “EnergiWise GmbH”: research → positioning → website → acquisition → CRM → analytics → experiments → financial model.</p>
+  <p style="margin-top:36px"><span class="tag">Nothing launched · no money spent · every number labelled fact, estimate or assumption</span></p>
+  <div class="foot" style="color:#9fb3c0"><span>EnergiWise growth engine</span><span>1 / 7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The problem</p>
+  <h2>German home solar got harder to sell — and the logic flipped</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li>Home-PV sales slowed markedly in 2025 (S03)</li>
+        <li>Feed-in tariff for new systems: <b>7.70 ct/kWh</b> (S06)</li>
+        <li>Household grid price: <b>≈ 37 ct/kWh</b> (S10)</li>
+        <li>Large players compete on financing and scale</li>
+      </ul>
+      <p class="note" style="margin-top:18px">A self-consumed kWh is worth ~5× an exported one → the product is now <b>“use your own power”</b>, and trust is the bottleneck.</p>
+    </div>
+    <div class="grid3" style="grid-template-columns:1fr;gap:12px">
+      <div class="stat"><b>€1,142 / yr</b><span>PV only · 8 kWp · 10.2-year payback</span></div>
+      <div class="stat"><b>€1,476 / yr</b><span>PV + 10 kWh battery · 10.9-year payback</span></div>
+      <div class="stat" style="border-left-color:var(--amber)"><b>13.5 years</b><span>payback of the battery increment — shown openly</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Worked example, Berlin, 4,500 kWh/yr · method on /methodik · sources in research/sources.md</span><span>2 / 7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Strategy</p>
+  <h2>Position on transparency — the white space competitors leave</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><b>3 personas:</b> family planner, independence-seeker, battery-retrofit owner</li>
+        <li><b>Psychology, used ethically:</b> loss aversion without fear, verifiable proof only, ranges not “up to” claims, no dark patterns</li>
+        <li><b>€30k/month plan (assumption):</b> Search 40 % · Meta 25 % · SEO 12 % · referral 8 % · testing 7 %</li>
+        <li><b>90-day roadmap</b> with weekly gates</li>
+      </ul>
+    </div>
+    <img class="img" src="../assets/screenshots/website/home_desktop.png" alt="EnergiWise home page">
+  </div>
+  <div class="foot"><span>strategy/ · research/</span><span>3 / 7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Execution</p>
+  <h2>A working system, not a slide deck</h2>
+  <img class="img" src="../assets/diagrams/architecture.png" alt="Architecture diagram" style="height:470px;width:auto;margin:0 auto">
+  <div class="foot"><span>Solid = implemented & tested · dashed = simulated · dotted = proposed, not connected</span><span>4 / 7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Measurement</p>
+  <h2>The model points at sales, not ad spend</h2>
+  <div class="cols">
+    <img class="img" src="../financial-model/output/tornado.png" alt="Sensitivity tornado chart">
+    <div>
+      <ul>
+        <li>Close rate is the <b>largest lever</b> on contribution</li>
+        <li>CAC target (€1,600) needs <b>close ≥ 21 %</b></li>
+        <li>Conservative case loses money at <b>every</b> budget → validate before scaling</li>
+        <li>Scale only while <b>marginal</b> CAC &lt; GP per contract ÷ 1.5</li>
+      </ul>
+      <p class="note" style="margin-top:14px">Model assumptions, not results. Synthetic Q1 data showed the same pattern: funnel on plan until the consultation.</p>
+    </div>
+  </div>
+  <div class="foot"><span>financial-model/ · analytics/</span><span>5 / 7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Rigour</p>
+  <h2>Evidence changed the plan</h2>
+  <table>
+    <tr><th>Finding</th><th>Change</th></tr>
+    <tr><td>~1-month sales lag → only ~29 of 60 planned contracts can close inside Q1</td><td>Goal restated: 240 consultations + ≥ 45 contracts from Q1 leads</td></tr>
+    <tr><td>At ~473 sessions/day only ≥ 20–25 % effects are detectable in 5 weeks</td><td>Bold tests only; pooled traffic; usability first for /preise</td></tr>
+    <tr><td>Daily peeking: 27.7 % false positives (A/A simulation)</td><td>Fixed horizons, pre-registered decision rules</td></tr>
+    <tr><td>Funnel SQL mixed denominators</td><td>Strict chain + 11 automated reconciliation checks</td></tr>
+  </table>
+  <p style="font-size:18px;margin-top:18px"><b>Quality:</b> 45 unit tests · 29/29 end-to-end checks · 0 WCAG violations (axe) · reproducible data</p>
+  <div class="foot"><span>reports/qa-report.md · PROJECT_STATUS.md</span><span>6 / 7</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Next</p>
+  <h2>What I would do with real data</h2>
+  <div class="cols">
+    <ul>
+      <li>Validate close rate and gross margin first</li>
+      <li>Launch Search in two regions; Meta for retargeting + hold-out test</li>
+      <li>Connect CRM and offline conversions before scaling budget</li>
+      <li>Weekly report + marginal-CAC budget rules</li>
+    </ul>
+    <div>
+      <p class="note"><b>Why this fits me:</b> chemical-engineering habits — mass balances (funnel reconciliation), sensitivity analysis, unit discipline — applied to marketing in the energy transition.</p>
+      <p style="font-size:18px;color:var(--slate)">Repository: README.md → run the site, the CRM demo and the model locally.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Thank you</span><span>7 / 7</span></div>
+</section>
+
+</body>
+</html>

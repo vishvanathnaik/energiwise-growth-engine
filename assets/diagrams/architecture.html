@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>EnergiWise growth engine — architecture</title>
+<style>
+:root{--navy:#0B2A3C;--teal:#0E6B5C;--amber:#F2A51A;--sky:#E6F0F4;--paper:#FAF8F3;--ink:#1B2430;--slate:#556270}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.35 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{width:1400px;padding:28px 32px}
+h1{font-size:22px;margin:0 0 4px;color:var(--navy)}.sub{color:var(--slate);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 34px 1fr 34px 1.1fr 34px 1fr 34px 1fr;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:10px}
+.col h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 2px}
+.box{background:#fff;border:2px solid var(--navy);border-radius:10px;padding:9px 11px}
+.box b{display:block;color:var(--navy);font-size:14px}.box span{color:var(--slate);font-size:12.5px}.box code{font-size:11.5px;color:var(--teal)}
+.sim{border-style:dashed;border-color:var(--slate)}
+.prop{border-style:dotted;border-color:var(--amber);background:#fffaf0}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--navy);font-size:26px;font-weight:700}
+.loop{margin-top:16px;border:2px solid var(--teal);border-radius:10px;padding:10px 14px;background:var(--sky);display:flex;gap:28px;align-items:center}
+.loop b{color:var(--navy)}
+.legend{display:flex;gap:22px;margin-top:14px;color:var(--slate);font-size:12.5px}
+.legend i{display:inline-block;width:26px;height:14px;border-radius:4px;background:#fff;vertical-align:-2px;margin-right:6px}
+</style></head><body><div class="wrap">
+<h1>EnergiWise Sustainable Energy Growth Marketing Engine — architecture</h1>
+<p class="sub">Fictional company · portfolio project · all performance data synthetic · nothing connected to live ad, analytics or CRM accounts</p>
+<div class="grid">
+ <div class="col"><h2>1 · Insight</h2>
+  <div class="box"><b>Market research</b><span>35 cited sources, competitors, personas, journey</span><br><code>research/</code></div>
+  <div class="box"><b>Psychology & brand</b><span>message matrix, ethics, claim rules</span><br><code>strategy/</code></div>
+  <div class="box"><b>Plan</b><span>channel budgets, KPIs, 90-day roadmap</span><br><code>strategy/</code></div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><h2>2 · Acquire</h2>
+  <div class="box"><b>SEO engine</b><span>60 keywords, 5 articles, briefs</span><br><code>seo/</code></div>
+  <div class="box prop"><b>Google Ads</b><span>Editor CSVs, paused</span><br><code>paid-media/google-ads/</code></div>
+  <div class="box prop"><b>Meta Ads</b><span>audiences, concepts, creatives</span><br><code>paid-media/</code></div>
+  <div class="box"><b>Content & social</b><span>30-day calendar, templates</span><br><code>content/</code></div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><h2>3 · Convert</h2>
+  <div class="box"><b>Website (Next.js 16 · TS · Tailwind)</b><span>24 pages, 3 segment landing pages, savings calculator</span><br><code>website/</code></div>
+  <div class="box"><b>Lead form + API</b><span>3 steps, validation, minimisation, scoring</span><br><code>/api/leads</code></div>
+  <div class="box"><b>Consent + event tracking</b><span>dataLayer only after consent</span><br><code>lib/track.ts</code></div>
+  <div class="box prop"><b>GA4 / GTM</b><span>measurement plan + container template</span></div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><h2>4 · Nurture</h2>
+  <div class="box"><b>Local CRM (SQLite)</b><span>transparent scoring, routing, SLA tasks</span><br><code>automation/crm.py</code></div>
+  <div class="box sim"><b>3 journeys</b><span>educational · high-intent · inactive; DOI, unsubscribe, retention</span></div>
+  <div class="box prop"><b>HubSpot / Make / offline conversions</b><span>import files + specs</span><br><code>automation/integrations/</code></div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><h2>5 · Measure & decide</h2>
+  <div class="box sim"><b>Synthetic dataset</b><span>986 leads, 2,772 daily rows (seeded)</span><br><code>data/synthetic/</code></div>
+  <div class="box"><b>SQL + dashboard</b><span>8 views, 11 cross-checks, Looker CSVs</span><br><code>analytics/</code></div>
+  <div class="box"><b>Experiments</b><span>6 specs, power plan, stats module</span><br><code>experiments/</code></div>
+  <div class="box"><b>Financial model</b><span>3 scenarios, sensitivity, Excel</span><br><code>financial-model/</code></div>
+  <div class="box"><b>AI workflows</b><span>competitors · SEO briefs · weekly report</span><br><code>automation/ai_workflows/</code></div>
+ </div>
+</div>
+<div class="loop"><b>↺ Feedback loop</b><span>weekly report → anomalies & pacing → budget rules (marginal CAC) → experiment backlog → new messages & landing pages</span></div>
+<div class="legend"><span><i style="border:2px solid var(--navy)"></i>Implemented & tested locally</span><span><i style="border:2px dashed var(--slate)"></i>Simulated (synthetic data / outbox instead of sending)</span><span><i style="border:2px dotted var(--amber);background:#fffaf0"></i>Proposed — configs ready, not connected</span></div>
+</div></body></html>

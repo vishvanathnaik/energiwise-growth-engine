@@ -1,0 +1,13 @@
+test,name,unit,baseline_metric,baseline,traffic_share_assumed,daily_units,mde_relative,n_per_arm,days_needed,feasible_in_8_weeks
+EXP-01,Hero headline (pooled entry pages),home + segment-LP sessions,form_start_rate,0.057,0.6,283.8,0.15,12362,91,False
+EXP-01,Hero headline (pooled entry pages),home + segment-LP sessions,form_start_rate,0.057,0.6,283.8,0.25,4643,35,True
+EXP-02,Savings messaging (two-sided),calculator completers,calc_to_form_ASSUMED,0.2,1.0,62.7,0.15,2943,98,False
+EXP-02,Savings messaging (two-sided),calculator completers,calc_to_form_ASSUMED,0.2,1.0,62.7,0.25,1094,35,True
+EXP-03,Verifiable proof block,service-page sessions,form_start_rate,0.057,0.4,189.2,0.15,12362,133,False
+EXP-03,Verifiable proof block,service-page sessions,form_start_rate,0.057,0.4,189.2,0.25,4643,56,True
+EXP-04,CTA language,all sessions,form_start_rate,0.057,1.0,472.9,0.1,27210,119,False
+EXP-04,CTA language,all sessions,form_start_rate,0.057,1.0,472.9,0.2,7104,35,True
+EXP-05,Form length 3 vs 2 steps,form starters,form_completion,0.4023,1.0,26.9,0.15,1057,84,False
+EXP-05,Form length 3 vs 2 steps,form starters,form_completion,0.4023,1.0,26.9,0.25,384,35,True
+EXP-06,Product presentation /preise,pricing sessions,form_start_rate,0.057,0.15,70.9,0.2,7104,203,False
+EXP-06,Product presentation /preise,pricing sessions,form_start_rate,0.057,0.15,70.9,0.3,3291,98,False

@@ -1,0 +1,5 @@
+data_label,lead_grade,leads,avg_score,lead_to_consultation,held_to_contract,lead_to_contract,avg_contract_value_eur
+SYNTHETIC,A,187,74.8,0.583,0.165,0.08,21085.0
+SYNTHETIC,B,622,60.1,0.307,0.139,0.037,15636.0
+SYNTHETIC,C,172,42.1,0.076,0.083,0.006,10208.0
+SYNTHETIC,D,5,27.4,0.0,,0.0,

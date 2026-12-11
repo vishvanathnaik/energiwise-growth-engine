@@ -1,0 +1,9 @@
+data_label,channel,campaign,spend_eur,clicks,leads,qualified_leads,consultations,contracts,ctr,cpc_eur,cpl_eur,qualified_share,cost_per_consultation_eur,media_cac_eur
+SYNTHETIC,paid_search,ew_search_brand_de,1377.0,1658,157,114,63,8,0.1754,0.83,8.77,0.726,21.85,172.0
+SYNTHETIC,paid_social,ew_meta_retargeting,4826.0,4176,99,62,33,3,0.0121,1.16,48.75,0.626,146.24,1609.0
+SYNTHETIC,paid_search,ew_search_speicher-nachruesten_all,6408.0,2309,90,67,31,5,0.0503,2.78,71.2,0.744,206.7,1282.0
+SYNTHETIC,paid_search,ew_search_pv-speicher_generic_bb-ber,14385.0,4110,142,83,43,4,0.0414,3.5,101.3,0.585,334.53,3596.0
+SYNTHETIC,paid_search,ew_search_ems-unabhaengigkeit_all,3203.0,954,24,18,9,2,0.0333,3.36,133.46,0.75,355.88,1601.0
+SYNTHETIC,paid_social,ew_meta_prospecting_leads,12178.0,12120,120,31,29,6,0.0095,1.0,101.49,0.258,419.94,2030.0
+SYNTHETIC,paid_search,ew_search_pv-speicher_generic_hh-muc,10838.0,2949,67,32,19,2,0.0406,3.68,161.77,0.478,570.44,5419.0
+SYNTHETIC,paid_social,ew_meta_education_traffic,4454.0,8813,37,5,7,2,0.0138,0.51,120.37,0.135,636.22,2227.0

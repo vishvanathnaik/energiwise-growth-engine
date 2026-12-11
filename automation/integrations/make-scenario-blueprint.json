@@ -1,0 +1,16 @@
+{
+  "_note": "ILLUSTRATIVE BLUEPRINT, not exported from a real Make account and not runnable as-is. Module names are descriptive; rebuild in Make (or n8n/Zapier) and insert connections there. No keys are stored here.",
+  "name": "EW lead intake -> CRM -> sales alert",
+  "flow": [
+    {"id": 1, "module": "webhooks:CustomWebHook", "purpose": "Receives POST from website /api/leads (same JSON as website/data/leads.jsonl)"},
+    {"id": 2, "module": "util:SetVariables", "purpose": "Drop fields not in the allow-list (data minimisation), lowercase e-mail"},
+    {"id": 3, "module": "http:ActionSendData", "purpose": "POST to scoring service or reuse score sent by website (score + breakdown)"},
+    {"id": 4, "module": "hubspot:createOrUpdateContact", "purpose": "Upsert by e-mail; map fields per hubspot-properties.csv", "connection": "<configured in Make, never in repo>"},
+    {"id": 5, "module": "builtin:BasicRouter", "routes": [
+      {"filter": "grade == 'A'", "then": [{"module": "slack:CreateMessage", "purpose": "#sales-alerts: first name, region, preferred channel, score (no e-mail/phone in Slack)"}]},
+      {"filter": "marketing_consent == true", "then": [{"module": "email:SendDOI", "purpose": "Double opt-in mail; nurture starts only after confirmation"}]}
+    ]},
+    {"id": 6, "module": "google-sheets:addRow", "purpose": "Optional audit log WITHOUT personal data: timestamp, grade, segment, utm_campaign"}
+  ],
+  "error_handling": "Resume directive on step 4 with 3 retries; on final failure write the payload to a private error store and alert ops. Never log full payloads to shared channels."
+}

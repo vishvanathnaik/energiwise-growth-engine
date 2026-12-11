@@ -1,0 +1,67 @@
+Campaign,Ad Group,Keyword,Match Type,Final URL,Status
+EW_Search_Brand_DE,Brand,energiwise,Exact,https://energiwise.example/,Paused
+EW_Search_Brand_DE,Brand,energiwise,Phrase,https://energiwise.example/,Paused
+EW_Search_Brand_DE,Brand,energi wise,Exact,https://energiwise.example/,Paused
+EW_Search_Brand_DE,Brand,energi wise,Phrase,https://energiwise.example/,Paused
+EW_Search_Brand_DE,Brand,energiwise solar,Exact,https://energiwise.example/,Paused
+EW_Search_Brand_DE,Brand,energiwise solar,Phrase,https://energiwise.example/,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,photovoltaik kosten einfamilienhaus,Exact,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,photovoltaik kosten einfamilienhaus,Phrase,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,solaranlage mit speicher kosten,Exact,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,solaranlage mit speicher kosten,Phrase,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,pv anlage kosten pro kwp,Exact,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,pv anlage kosten pro kwp,Phrase,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,solaranlage 8 kwp kosten,Exact,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Kosten,solaranlage 8 kwp kosten,Phrase,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Rechner,photovoltaik rechner,Exact,https://energiwise.example/preise#rechner,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Rechner,photovoltaik rechner,Phrase,https://energiwise.example/preise#rechner,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Rechner,solaranlage amortisation berechnen,Exact,https://energiwise.example/preise#rechner,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Rechner,solaranlage amortisation berechnen,Phrase,https://energiwise.example/preise#rechner,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Rechner,photovoltaik eigenverbrauch berechnen,Exact,https://energiwise.example/preise#rechner,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Rechner,photovoltaik eigenverbrauch berechnen,Phrase,https://energiwise.example/preise#rechner,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lohnt-sich,lohnt sich photovoltaik,Exact,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lohnt-sich,lohnt sich photovoltaik,Phrase,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lohnt-sich,lohnt sich solaranlage mit speicher,Exact,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lohnt-sich,lohnt sich solaranlage mit speicher,Phrase,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,solaranlage berlin,Exact,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,solaranlage berlin,Phrase,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,photovoltaik brandenburg,Exact,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,photovoltaik brandenburg,Phrase,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,photovoltaik potsdam,Exact,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,photovoltaik potsdam,Phrase,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,photovoltaik falkensee,Exact,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_BB-BER,Lokal,photovoltaik falkensee,Phrase,https://energiwise.example/fuer-familien,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Kosten,photovoltaik kosten einfamilienhaus,Exact,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Kosten,photovoltaik kosten einfamilienhaus,Phrase,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Kosten,solaranlage mit speicher kosten,Exact,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Kosten,solaranlage mit speicher kosten,Phrase,https://energiwise.example/preise,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Lokal,solaranlage hamburg,Exact,https://energiwise.example/beratung,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Lokal,solaranlage hamburg,Phrase,https://energiwise.example/beratung,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Lokal,photovoltaik münchen,Exact,https://energiwise.example/beratung,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Lokal,photovoltaik münchen,Phrase,https://energiwise.example/beratung,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Lokal,pv anlage landkreis münchen,Exact,https://energiwise.example/beratung,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Lokal,pv anlage landkreis münchen,Phrase,https://energiwise.example/beratung,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Waermepumpe-EAuto,photovoltaik wärmepumpe kombinieren,Exact,https://energiwise.example/unabhaengigkeit,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Waermepumpe-EAuto,photovoltaik wärmepumpe kombinieren,Phrase,https://energiwise.example/unabhaengigkeit,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Waermepumpe-EAuto,pv anlage e-auto laden,Exact,https://energiwise.example/unabhaengigkeit,Paused
+EW_Search_PV-Speicher_Generic_HH-MUC,Waermepumpe-EAuto,pv anlage e-auto laden,Phrase,https://energiwise.example/unabhaengigkeit,Paused
+EW_Search_Speicher-Nachruesten_All,Nachruesten,stromspeicher nachrüsten,Exact,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,Nachruesten,stromspeicher nachrüsten,Phrase,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,Nachruesten,speicher nachrüsten pv anlage,Exact,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,Nachruesten,speicher nachrüsten pv anlage,Phrase,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,Nachruesten,batteriespeicher nachrüsten,Exact,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,Nachruesten,batteriespeicher nachrüsten,Phrase,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,EEG-Ende,eeg vergütung ausgelaufen,Exact,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,EEG-Ende,eeg vergütung ausgelaufen,Phrase,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,EEG-Ende,ausgeförderte pv anlage speicher,Exact,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,EEG-Ende,ausgeförderte pv anlage speicher,Phrase,https://energiwise.example/speicher-nachruesten,Paused
+EW_Search_Speicher-Nachruesten_All,Speicher-Kosten,stromspeicher kosten,Exact,https://energiwise.example/stromspeicher,Paused
+EW_Search_Speicher-Nachruesten_All,Speicher-Kosten,stromspeicher kosten,Phrase,https://energiwise.example/stromspeicher,Paused
+EW_Search_Speicher-Nachruesten_All,Speicher-Kosten,batteriespeicher photovoltaik kosten,Exact,https://energiwise.example/stromspeicher,Paused
+EW_Search_Speicher-Nachruesten_All,Speicher-Kosten,batteriespeicher photovoltaik kosten,Phrase,https://energiwise.example/stromspeicher,Paused
+EW_Search_EMS-Unabhaengigkeit_All,EMS,energiemanagement photovoltaik,Exact,https://energiwise.example/energiemanagement,Paused
+EW_Search_EMS-Unabhaengigkeit_All,EMS,energiemanagement photovoltaik,Phrase,https://energiwise.example/energiemanagement,Paused
+EW_Search_EMS-Unabhaengigkeit_All,EMS,pv überschussladen wallbox,Exact,https://energiwise.example/energiemanagement,Paused
+EW_Search_EMS-Unabhaengigkeit_All,EMS,pv überschussladen wallbox,Phrase,https://energiwise.example/energiemanagement,Paused
+EW_Search_EMS-Unabhaengigkeit_All,EMS,sg ready wärmepumpe photovoltaik,Exact,https://energiwise.example/energiemanagement,Paused
+EW_Search_EMS-Unabhaengigkeit_All,EMS,sg ready wärmepumpe photovoltaik,Phrase,https://energiwise.example/energiemanagement,Paused

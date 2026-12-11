@@ -1,0 +1,7 @@
+data_label,step_no,step,volume,step_rate,rate_from_sessions
+SYNTHETIC,1,Sessions,43036,,1.0
+SYNTHETIC,2,Lead form starts,2451,0.057,0.057
+SYNTHETIC,3,Leads (form submitted),986,0.4023,0.0229
+SYNTHETIC,4,Consultations booked,313,0.3174,0.00727
+SYNTHETIC,5,Consultations held,268,0.8562,0.00623
+SYNTHETIC,6,Contracts signed,39,0.1455,0.000906

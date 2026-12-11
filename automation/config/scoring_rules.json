@@ -1,0 +1,31 @@
+{
+  "_comment": "Transparent lead-scoring rules. Single source of truth: automation/config/scoring_rules.json (copied to website/src/lib/scoring-rules.json; QA checks they are identical). Weights are ASSUMPTIONS to be recalibrated against closed deals.",
+  "version": "1.0",
+  "fit": {
+    "ownership": { "yes": 20, "planned": 8, "no": 0 },
+    "property_type": { "detached": 10, "semi_terraced": 8, "multi_family": 3 },
+    "in_service_area": { "true": 10, "false": 0 },
+    "consumption_band": { "gt6000": 10, "4000_6000": 7, "2500_4000": 4, "lt2500": 1 }
+  },
+  "intent": {
+    "timeline": { "0_3": 20, "3_6": 12, "6_12": 6, "researching": 2 },
+    "interest": { "pv_battery": 10, "battery_retrofit": 10, "ems": 6, "unsure": 4 },
+    "phone_provided": 5
+  },
+  "behaviour": {
+    "booked_consultation": 15,
+    "calculator_complete": 5,
+    "pricing_page_view": 3,
+    "email_click": 3,
+    "email_click_max": 9,
+    "inactive_30d_penalty": -10
+  },
+  "max_score": 100,
+  "grades": [
+    { "grade": "A", "min": 70, "label": "Hot", "action": "Sales contact within 1 business day via preferred channel" },
+    { "grade": "B", "min": 50, "label": "Warm", "action": "Nurture + advisor follow-up within 3 business days" },
+    { "grade": "C", "min": 30, "label": "Nurture", "action": "Educational nurture sequence" },
+    { "grade": "D", "min": 0, "label": "Early", "action": "Education-only content; no sales contact" }
+  ],
+  "service_area_postcode_prefixes": ["10", "12", "13", "14", "15", "16", "20", "21", "22", "80", "81", "82", "85"]
+}

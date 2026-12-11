@@ -1,0 +1,50 @@
+Shared negative list,Keyword,Match Type,Applies to
+EW_Neg_Irrelevant,balkonkraftwerk,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,mieter,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,mietwohnung,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,selber bauen,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,selbst bauen,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,diy,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,gebraucht,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,ebay,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,kleinanzeigen,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,job,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,jobs,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,stellenangebot,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,ausbildung,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,gehalt,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,praktikum,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,solarteur werden,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,gewerbe,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,freiflächenanlage,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,solarpark,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,agri pv,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,industrie,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,landwirtschaft,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,camping,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,wohnmobil,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,boot,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,garten,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,inselanlage,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,12v,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,powerbank,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,aktie,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,aktien,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,etf,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,börse,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,insolvenz,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,pleite,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,kostenlos herunterladen,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,pdf,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,wikipedia,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,definition,Phrase,All non-brand campaigns
+EW_Neg_Irrelevant,mieten statt kaufen,Phrase,All non-brand campaigns
+EW_Neg_Competitors,enpal,Phrase,All non-brand campaigns
+EW_Neg_Competitors,1komma5,Phrase,All non-brand campaigns
+EW_Neg_Competitors,zolar,Phrase,All non-brand campaigns
+EW_Neg_Competitors,otovo,Phrase,All non-brand campaigns
+EW_Neg_Competitors,svea,Phrase,All non-brand campaigns
+EW_Neg_Competitors,eon solar,Phrase,All non-brand campaigns
+EW_Neg_RouteRetrofit,nachrüsten,Phrase,Generic PV campaigns
+EW_Neg_RouteRetrofit,ausgefördert,Phrase,Generic PV campaigns
+EW_Neg_RouteRetrofit,eeg vergütung ausgelaufen,Phrase,Generic PV campaigns

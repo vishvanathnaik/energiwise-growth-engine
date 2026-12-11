@@ -1,0 +1,464 @@
+{
+  "base": "http://localhost:3100",
+  "ranAt": "2026-12-11T00:44:46.295Z",
+  "checks": [
+    {
+      "name": "sitemap lists ≥ 20 URLs",
+      "ok": true,
+      "detail": "20 URLs"
+    },
+    {
+      "name": "robots.txt disallows /api/ and /danke",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all routes return 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console/page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "exactly one h1 per page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "title + meta description on every page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unique titles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "html lang=\"de\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all images have alt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical on indexable pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "axe: no serious/critical WCAG 2.1 A/AA violations",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown route returns 404",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no broken internal links",
+      "ok": true,
+      "detail": "21 unique links checked "
+    },
+    {
+      "name": "no horizontal overflow at 390 px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu opens and navigates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no analytics events before consent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rejecting consent → no events pushed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "accepting consent → cta_click pushed",
+      "ok": true,
+      "detail": "consent_update,cta_click"
+    },
+    {
+      "name": "calculator recalculates on input",
+      "ok": true,
+      "detail": "battery → 0 kWh shows PV-only benefit €1,142"
+    },
+    {
+      "name": "form: empty step 1 shows field errors",
+      "ok": true,
+      "detail": "4 errors"
+    },
+    {
+      "name": "form: invalid email + missing privacy consent blocked",
+      "ok": true,
+      "detail": "2 errors"
+    },
+    {
+      "name": "form: valid submission → /danke with score",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lead stored with data minimisation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API: malformed body → 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "API: non-object JSON (null) → 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "API: non-object JSON ([1,2]) → 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "API: non-object JSON (42) → 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "API: invalid lead → 422",
+      "ok": true,
+      "detail": "422"
+    },
+    {
+      "name": "API: unknown fields dropped before storage",
+      "ok": true,
+      "detail": "200"
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Solaranlage mit Speicher – transparent berechnet | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Solaranlage, Stromspeicher & Energiemanagement für Eigenheime in Berlin, Brandenburg, Hamburg und München. Alle Annahmen sichtbar, Ersparnis selbst nachrechnen.",
+      "canonical": "https://energiwise.example/",
+      "imgsNoAlt": 0,
+      "jsonld": 2,
+      "axeViolations": 0
+    },
+    {
+      "route": "/solaranlagen",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Solaranlage fürs Einfamilienhaus – Planung & Kosten | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Photovoltaik fürs Eigenheim in Berlin, Brandenburg, Hamburg & München: Auslegung, Kosten pro kWp, Ertrag und Eigenverbrauch – transparent erklärt.",
+      "canonical": "https://energiwise.example/solaranlagen",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/stromspeicher",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Stromspeicher für Photovoltaik – lohnt sich das? | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Batteriespeicher fürs Eigenheim: Eigenversorgung, Kosten pro kWh, Amortisation und ehrliche Einordnung. Auch zum Nachrüsten bestehender Anlagen.",
+      "canonical": "https://energiwise.example/stromspeicher",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/energiemanagement",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Energiemanagement für PV, Wärmepumpe & E-Auto | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Intelligentes Energiemanagement (EMS) verteilt Solarstrom auf Speicher, Wärmepumpe und Wallbox – messbar im Dashboard.",
+      "canonical": "https://energiwise.example/energiemanagement",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/preise",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Preise & Ersparnis – Solaranlage mit Speicher | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Was kostet eine Solaranlage mit Speicher? Öffentliche Preisspannen, drei Beispielpakete und ein Rechner mit allen Annahmen.",
+      "canonical": "https://energiwise.example/preise",
+      "imgsNoAlt": 0,
+      "jsonld": 2,
+      "axeViolations": 0
+    },
+    {
+      "route": "/beratung",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Kostenlose Beratung buchen | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "30-minütige Video- oder Telefonberatung zu Solaranlage, Speicher und Energiemanagement – unverbindlich und ohne Verkaufsdruck.",
+      "canonical": "https://energiwise.example/beratung",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/fuer-familien",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Solaranlage für Familien – planbare Energiekosten | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Für Familien mit Eigenheim in Berlin & Brandenburg: Solaranlage mit Speicher, offen gerechnet. Jede Annahme sichtbar, Angebot mit Einzelposten.",
+      "canonical": "https://energiwise.example/fuer-familien",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/unabhaengigkeit",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Energie-Unabhängigkeit: PV, Speicher, Wärmepumpe & E-Auto | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Ihr Haus als steuerbares Kraftwerk: Photovoltaik, Speicher und Energiemanagement für Wärmepumpe und Wallbox – technisch sauber geplant.",
+      "canonical": "https://energiwise.example/unabhaengigkeit",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/speicher-nachruesten",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Stromspeicher nachrüsten – kostenloser Kompatibilitäts-Check | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Sie haben schon eine Solaranlage? Speicher nachrüsten und mehr eigenen Strom nutzen. Kostenloser Check Ihrer bestehenden Anlage, ohne Verkaufsdruck.",
+      "canonical": "https://energiwise.example/speicher-nachruesten",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ratgeber",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Ratgeber: Solar, Speicher & Energiekosten | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Fundierte Ratgeber zu Wirtschaftlichkeit, Stromspeicher, Unabhängigkeit, Installation und Energiesparen – mit Quellen.",
+      "canonical": "https://energiwise.example/ratgeber",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/faq",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "FAQ – Solaranlage, Speicher & Förderung | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Antworten zu Kosten, Speicher, Einspeisevergütung, Förderung und Ablauf – mit Quellen.",
+      "canonical": "https://energiwise.example/faq",
+      "imgsNoAlt": 0,
+      "jsonld": 2,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ueber-uns",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Über uns – warum wir offen rechnen | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "EnergiWise (fiktiv) – ein Klimatech-Startup aus Berlin für Solar, Speicher und Energiemanagement mit transparenter Wirtschaftlichkeit.",
+      "canonical": "https://energiwise.example/ueber-uns",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/methodik",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Methodik & Quellen | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Wie der EnergiWise-Rechner rechnet: Formeln, Annahmen und Quellen (BDEW, Bundesnetzagentur, Verbraucherzentrale, BMF).",
+      "canonical": "https://energiwise.example/methodik",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/datenschutz",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Datenschutz | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Datenschutzhinweise (Demo) der fiktiven EnergiWise GmbH.",
+      "canonical": "https://energiwise.example/datenschutz",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/impressum",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Impressum | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Impressum (Demo) der fiktiven EnergiWise GmbH – Portfolio-Projekt ohne echte Geschäftstätigkeit.",
+      "canonical": "https://energiwise.example/impressum",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Lohnt sich eine Solaranlage 2026? Kosten & Rechenbeispiel",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Was kostet eine PV-Anlage 2026 und ab wann rechnet sie sich? Preise pro kWp, Eigenverbrauch vs. Einspeisung und ein offenes Rechenbeispiel mit Quellen.",
+      "canonical": "https://energiwise.example/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ratgeber/stromspeicher-lohnt-sich",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Lohnt sich ein Stromspeicher? Ehrliche Rechnung 2026",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Batteriespeicher für die PV-Anlage: Kosten pro kWh, Eigenversorgung, Amortisation und wann sich ein Speicher wirklich lohnt – mit offenem Rechenbeispiel.",
+      "canonical": "https://energiwise.example/ratgeber/stromspeicher-lohnt-sich",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ratgeber/energieunabhaengigkeit-eigenheim",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Energieunabhängig im Eigenheim: Was realistisch ist",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Wie unabhängig kann ein Eigenheim mit PV, Speicher, Wärmepumpe und E-Auto werden? Autarkiegrad, Grenzen im Winter und sinnvolle Systemplanung.",
+      "canonical": "https://energiwise.example/ratgeber/energieunabhaengigkeit-eigenheim",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ratgeber/photovoltaik-installation-ablauf",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "PV-Anlage installieren: Ablauf, Dauer & Checkliste",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Von der Dachprüfung bis zur Inbetriebnahme: So läuft die Installation einer Solaranlage ab – mit Checkliste zu Dach, Zählerschrank, Anmeldung und Solarpflicht.",
+      "canonical": "https://energiwise.example/ratgeber/photovoltaik-installation-ablauf",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/ratgeber/stromkosten-senken-haushalt",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Stromkosten senken im Eigenheim: 9 Hebel mit Zahlen",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Wie deutsche Haushalte ihre Stromkosten senken: Tarif, Verbrauch, Lastverschiebung, Solarstrom und Speicher – nach Wirkung sortiert und mit Quellen.",
+      "canonical": "https://energiwise.example/ratgeber/stromkosten-senken-haushalt",
+      "imgsNoAlt": 0,
+      "jsonld": 3,
+      "axeViolations": 0
+    },
+    {
+      "route": "/danke",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Vielen Dank | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Solaranlagen, Stromspeicher und Energiemanagement für Eigenheime in Berlin, Brandenburg, Hamburg und München – mit transparenten Zahlen.",
+      "canonical": "https://energiwise.example/",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    },
+    {
+      "route": "/tracking-demo",
+      "status": 200,
+      "consoleErrors": [],
+      "title": "Tracking-Demo (GA4-Events) | EnergiWise",
+      "lang": "de",
+      "h1": 1,
+      "desc": "Solaranlagen, Stromspeicher und Energiemanagement für Eigenheime in Berlin, Brandenburg, Hamburg und München – mit transparenten Zahlen.",
+      "canonical": "https://energiwise.example/tracking-demo",
+      "imgsNoAlt": 0,
+      "jsonld": 1,
+      "axeViolations": 0
+    }
+  ],
+  "axe": {
+    "/": [],
+    "/solaranlagen": [],
+    "/stromspeicher": [],
+    "/energiemanagement": [],
+    "/preise": [],
+    "/beratung": [],
+    "/fuer-familien": [],
+    "/unabhaengigkeit": [],
+    "/speicher-nachruesten": [],
+    "/ratgeber": [],
+    "/faq": [],
+    "/ueber-uns": [],
+    "/methodik": [],
+    "/datenschutz": [],
+    "/impressum": [],
+    "/ratgeber/solaranlage-kosten-wirtschaftlichkeit-2026": [],
+    "/ratgeber/stromspeicher-lohnt-sich": [],
+    "/ratgeber/energieunabhaengigkeit-eigenheim": [],
+    "/ratgeber/photovoltaik-installation-ablauf": [],
+    "/ratgeber/stromkosten-senken-haushalt": [],
+    "/danke": [],
+    "/tracking-demo": []
+  },
+  "brokenLinks": []
+}

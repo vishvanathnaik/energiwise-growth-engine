@@ -1,0 +1,351 @@
+id,contact_id,ts,channel,message_id,subject,legal_basis,utm_campaign
+1,C-49690422f5,2027-01-11T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+2,C-36b3f64f1a,2027-01-11T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+3,C-ccadacea51,2027-01-11T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+60,C-61dc2cc255,2027-01-11T10:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+42,C-fbd600ad80,2027-01-11T12:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+20,C-b74837c6ff,2027-01-11T14:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+61,C-49690422f5,2027-01-11T17:00:00,email,E1,"Ihre Rechnung, Katrin – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+62,C-36b3f64f1a,2027-01-11T17:00:00,email,E1,"Ihre Rechnung, Sabine – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+63,C-ccadacea51,2027-01-11T17:00:00,email,E1,"Ihre Rechnung, Jonas – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+64,C-fbd600ad80,2027-01-11T17:00:00,email,E1,"Ihre Rechnung, Synth075 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+65,C-b74837c6ff,2027-01-11T17:00:00,email,E1,"Ihre Rechnung, Synth028 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+27,C-f222b91f41,2027-01-11T18:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+5,C-49e1eb17b1,2027-01-12T01:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+15,C-4859abc053,2027-01-12T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+66,C-d6e4ec490c,2027-01-12T11:00:00,email,T1,Ihr Termin am 2027-01-15 17:30 ist bestätigt,Art. 6(1)(b) GDPR – pre-contractual,
+4,C-1ea727f029,2027-01-12T13:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+67,C-f222b91f41,2027-01-12T17:00:00,email,E1,"Ihre Rechnung, Synth051 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+68,C-d6e4ec490c,2027-01-12T17:00:00,email,T2,Morgen sprechen wir über Ihr Dach,Art. 6(1)(b) GDPR,
+69,C-1ea727f029,2027-01-12T17:00:00,email,E1,"Ihre Rechnung, Synth001 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+6,C-f8e0e95140,2027-01-12T18:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+31,C-f763c0a7eb,2027-01-13T01:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+57,C-a9507878d4,2027-01-13T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+48,C-f1744925ef,2027-01-13T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+52,C-394172ed4e,2027-01-13T16:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+70,C-f8e0e95140,2027-01-13T17:00:00,email,E1,"Ihre Rechnung, Synth005 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+71,C-f763c0a7eb,2027-01-13T17:00:00,email,E1,"Ihre Rechnung, Synth055 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+72,C-f1744925ef,2027-01-13T17:00:00,email,E1,"Ihre Rechnung, Synth090 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+73,C-394172ed4e,2027-01-13T17:00:00,email,E1,"Ihre Rechnung, Synth099 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+14,C-7f658d3808,2027-01-14T07:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+10,C-70dfceefd9,2027-01-14T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+53,C-0a332a1a79,2027-01-14T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+74,C-7f658d3808,2027-01-14T17:00:00,email,E1,"Ihre Rechnung, Synth018 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+75,C-70dfceefd9,2027-01-14T17:00:00,email,E1,"Ihre Rechnung, Synth013 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+76,C-0a332a1a79,2027-01-14T17:00:00,email,E1,"Ihre Rechnung, Synth103 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+77,C-49690422f5,2027-01-14T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+78,C-36b3f64f1a,2027-01-14T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+79,C-ccadacea51,2027-01-14T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+80,C-fbd600ad80,2027-01-14T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+81,C-b74837c6ff,2027-01-14T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+24,C-265749fbc8,2027-01-15T04:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+82,C-f222b91f41,2027-01-15T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+83,C-1ea727f029,2027-01-15T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+41,C-26a35a4d26,2027-01-16T06:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+43,C-77fe62b0ab,2027-01-16T06:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+58,C-647cc45c36,2027-01-16T10:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+30,C-4fb756202f,2027-01-16T12:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+39,C-ac717d815a,2027-01-16T15:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+84,C-f8e0e95140,2027-01-16T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+85,C-f763c0a7eb,2027-01-16T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+86,C-77fe62b0ab,2027-01-16T17:00:00,email,E1,"Ihre Rechnung, Synth078 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+87,C-f1744925ef,2027-01-16T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+88,C-647cc45c36,2027-01-16T17:00:00,email,E1,"Ihre Rechnung, Synth112 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+89,C-ac717d815a,2027-01-16T17:00:00,email,E1,"Ihre Rechnung, Synth071 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+90,C-394172ed4e,2027-01-16T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+34,C-22eac9d645,2027-01-17T00:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+23,C-f2122aa2fa,2027-01-17T15:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+91,C-22eac9d645,2027-01-17T17:00:00,email,E1,"Ihre Rechnung, Synth062 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+92,C-7f658d3808,2027-01-17T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+93,C-70dfceefd9,2027-01-17T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+94,C-0a332a1a79,2027-01-17T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+95,C-f2122aa2fa,2027-01-17T17:00:00,email,E1,"Ihre Rechnung, Synth032 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+29,C-4795f401fe,2027-01-17T22:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+36,C-48aa6be451,2027-01-18T00:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+8,C-9c6c0d4ee9,2027-01-18T02:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+40,C-ecab628f10,2027-01-18T14:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+96,C-4795f401fe,2027-01-18T17:00:00,email,E1,"Ihre Rechnung, Synth053 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+97,C-48aa6be451,2027-01-18T17:00:00,email,E1,"Ihre Rechnung, Synth067 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+98,C-9c6c0d4ee9,2027-01-18T17:00:00,email,E1,"Ihre Rechnung, Synth007 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+99,C-49690422f5,2027-01-18T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+100,C-36b3f64f1a,2027-01-18T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+101,C-fbd600ad80,2027-01-18T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+102,C-b74837c6ff,2027-01-18T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+103,C-ecab628f10,2027-01-18T17:00:00,email,E1,"Ihre Rechnung, Synth072 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+28,C-e29eae8e35,2027-01-19T02:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+37,C-055df38c50,2027-01-19T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+18,C-c05804c5f3,2027-01-19T12:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+104,C-f222b91f41,2027-01-19T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+105,C-77fe62b0ab,2027-01-19T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+106,C-055df38c50,2027-01-19T17:00:00,email,E1,"Ihre Rechnung, Synth069 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+107,C-647cc45c36,2027-01-19T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+108,C-1ea727f029,2027-01-19T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+109,C-ac717d815a,2027-01-19T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+13,C-8046505beb,2027-01-19T21:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+51,C-3448685ee9,2027-01-19T23:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+17,C-0a603f9e08,2027-01-20T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+35,C-898f669ea1,2027-01-20T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+49,C-89896c190d,2027-01-20T13:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+110,C-f8e0e95140,2027-01-20T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+111,C-8046505beb,2027-01-20T17:00:00,email,E1,"Ihre Rechnung, Synth017 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+112,C-3448685ee9,2027-01-20T17:00:00,email,E1,"Ihre Rechnung, Synth098 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+113,C-22eac9d645,2027-01-20T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+114,C-f763c0a7eb,2027-01-20T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+115,C-0a603f9e08,2027-01-20T17:00:00,email,E1,"Ihre Rechnung, Synth023 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+116,C-f1744925ef,2027-01-20T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+117,C-89896c190d,2027-01-20T17:00:00,email,E1,"Ihre Rechnung, Synth091 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+118,C-f2122aa2fa,2027-01-20T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+119,C-394172ed4e,2027-01-20T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+54,C-4f67b93868,2027-01-21T05:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+19,C-0a32ce0115,2027-01-21T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+47,C-218e58a124,2027-01-21T11:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+33,C-9787aab705,2027-01-21T12:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+59,C-57b03b7bfb,2027-01-21T15:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+120,C-4795f401fe,2027-01-21T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+121,C-48aa6be451,2027-01-21T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+122,C-9c6c0d4ee9,2027-01-21T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+123,C-4f67b93868,2027-01-21T17:00:00,email,E1,"Ihre Rechnung, Synth105 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+124,C-7f658d3808,2027-01-21T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+125,C-70dfceefd9,2027-01-21T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+126,C-0a32ce0115,2027-01-21T17:00:00,email,E1,"Ihre Rechnung, Synth026 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+127,C-0a332a1a79,2027-01-21T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+128,C-d6e4ec490c,2027-01-21T17:00:00,email,T3,Fragen zu Ihrem Angebot?,Art. 6(1)(b) GDPR,
+129,C-ecab628f10,2027-01-21T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+130,C-57b03b7bfb,2027-01-21T17:00:00,email,E1,"Ihre Rechnung, Synth114 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+9,C-5b66615587,2027-01-22T00:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+44,C-45cc754fb3,2027-01-22T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+38,C-dc05b8b0a7,2027-01-22T09:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+25,C-756015f6ca,2027-01-22T16:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+32,C-6c8defc8f9,2027-01-22T17:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+131,C-5b66615587,2027-01-22T17:00:00,email,E1,"Ihre Rechnung, Synth008 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+132,C-055df38c50,2027-01-22T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+133,C-45cc754fb3,2027-01-22T17:00:00,email,E1,"Ihre Rechnung, Synth082 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+134,C-dc05b8b0a7,2027-01-22T17:00:00,email,E1,"Ihre Rechnung, Synth070 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+135,C-6c8defc8f9,2027-01-22T17:00:00,email,E1,"Ihre Rechnung, Synth058 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+21,C-9842eb4a6a,2027-01-22T19:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+45,C-caa6fe1ac2,2027-01-22T21:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+55,C-6b229a567c,2027-01-23T02:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+11,C-340f4d84f5,2027-01-23T08:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+7,C-8c912b0148,2027-01-23T11:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+46,C-57e68e7ae0,2027-01-23T16:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+136,C-9842eb4a6a,2027-01-23T17:00:00,email,E1,"Ihre Rechnung, Synth030 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+137,C-8046505beb,2027-01-23T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+138,C-caa6fe1ac2,2027-01-23T17:00:00,email,E1,"Ihre Rechnung, Synth085 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+139,C-3448685ee9,2027-01-23T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+140,C-6b229a567c,2027-01-23T17:00:00,email,E1,"Ihre Rechnung, Synth108 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+141,C-77fe62b0ab,2027-01-23T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+142,C-340f4d84f5,2027-01-23T17:00:00,email,E1,"Ihre Rechnung, Synth014 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+143,C-49690422f5,2027-01-23T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+144,C-36b3f64f1a,2027-01-23T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+145,C-0a603f9e08,2027-01-23T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+146,C-647cc45c36,2027-01-23T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+147,C-fbd600ad80,2027-01-23T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+148,C-89896c190d,2027-01-23T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+149,C-b74837c6ff,2027-01-23T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+150,C-ac717d815a,2027-01-23T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+151,C-57e68e7ae0,2027-01-23T17:00:00,email,E1,"Ihre Rechnung, Synth087 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+12,C-1ddefa67cf,2027-01-23T20:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+26,C-7d153377f4,2027-01-24T03:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+152,C-f222b91f41,2027-01-24T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+153,C-1ddefa67cf,2027-01-24T17:00:00,email,E1,"Ihre Rechnung, Synth015 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+154,C-22eac9d645,2027-01-24T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+155,C-7d153377f4,2027-01-24T17:00:00,email,E1,"Ihre Rechnung, Synth050 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+156,C-4f67b93868,2027-01-24T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+157,C-0a32ce0115,2027-01-24T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+158,C-1ea727f029,2027-01-24T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+159,C-f2122aa2fa,2027-01-24T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+160,C-57b03b7bfb,2027-01-24T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+16,C-27f4e72920,2027-01-24T18:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+22,C-2366eb3831,2027-01-25T01:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+56,C-d7c0368879,2027-01-25T06:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+50,C-b8528b66d3,2027-01-25T07:00:00,email,DOI,Bitte bestätigen Sie Ihre Anmeldung,Art. 6(1)(a) GDPR – double opt-in request,
+161,C-f8e0e95140,2027-01-25T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+162,C-27f4e72920,2027-01-25T17:00:00,email,E1,"Ihre Rechnung, Synth022 – mit allen Annahmen",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+163,C-4795f401fe,2027-01-25T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+164,C-5b66615587,2027-01-25T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+165,C-48aa6be451,2027-01-25T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+166,C-f763c0a7eb,2027-01-25T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+167,C-9c6c0d4ee9,2027-01-25T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+168,C-45cc754fb3,2027-01-25T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+169,C-dc05b8b0a7,2027-01-25T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+170,C-f1744925ef,2027-01-25T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+171,C-ecab628f10,2027-01-25T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+172,C-394172ed4e,2027-01-25T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+173,C-6c8defc8f9,2027-01-25T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+174,C-9842eb4a6a,2027-01-26T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+175,C-caa6fe1ac2,2027-01-26T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+176,C-6b229a567c,2027-01-26T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+177,C-7f658d3808,2027-01-26T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+178,C-70dfceefd9,2027-01-26T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+179,C-340f4d84f5,2027-01-26T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+180,C-055df38c50,2027-01-26T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+181,C-0a332a1a79,2027-01-26T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+182,C-57e68e7ae0,2027-01-26T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+183,C-1ddefa67cf,2027-01-27T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+184,C-8046505beb,2027-01-27T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+185,C-3448685ee9,2027-01-27T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+186,C-7d153377f4,2027-01-27T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+187,C-0a603f9e08,2027-01-27T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+188,C-89896c190d,2027-01-27T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+189,C-27f4e72920,2027-01-28T17:00:00,email,E2,Warum 29 Cent den Unterschied machen,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+190,C-4f67b93868,2027-01-28T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+191,C-77fe62b0ab,2027-01-28T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+192,C-0a32ce0115,2027-01-28T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+193,C-647cc45c36,2027-01-28T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+194,C-ac717d815a,2027-01-28T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+195,C-57b03b7bfb,2027-01-28T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+196,C-49690422f5,2027-01-29T11:00:00,email,T1,Ihr Termin am 2027-02-01 17:30 ist bestätigt,Art. 6(1)(b) GDPR – pre-contractual,
+197,C-5b66615587,2027-01-29T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+198,C-22eac9d645,2027-01-29T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+199,C-45cc754fb3,2027-01-29T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+200,C-36b3f64f1a,2027-01-29T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+201,C-dc05b8b0a7,2027-01-29T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+202,C-fbd600ad80,2027-01-29T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+203,C-b74837c6ff,2027-01-29T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+204,C-f2122aa2fa,2027-01-29T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+205,C-6c8defc8f9,2027-01-29T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+206,C-f222b91f41,2027-01-30T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+207,C-9842eb4a6a,2027-01-30T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+208,C-caa6fe1ac2,2027-01-30T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+209,C-4795f401fe,2027-01-30T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+210,C-48aa6be451,2027-01-30T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+211,C-9c6c0d4ee9,2027-01-30T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+212,C-6b229a567c,2027-01-30T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+213,C-340f4d84f5,2027-01-30T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+214,C-49690422f5,2027-01-30T17:00:00,email,T2,Morgen sprechen wir über Ihr Dach,Art. 6(1)(b) GDPR,
+215,C-1ea727f029,2027-01-30T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+216,C-ecab628f10,2027-01-30T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+217,C-57e68e7ae0,2027-01-30T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+218,C-f8e0e95140,2027-01-31T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+219,C-1ddefa67cf,2027-01-31T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+220,C-f763c0a7eb,2027-01-31T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+221,C-7d153377f4,2027-01-31T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+222,C-055df38c50,2027-01-31T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+223,C-f1744925ef,2027-01-31T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+224,C-394172ed4e,2027-01-31T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+225,C-27f4e72920,2027-02-01T17:00:00,email,E3,Speicher: Was er bringt – und was nicht,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+226,C-8046505beb,2027-02-01T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+227,C-3448685ee9,2027-02-01T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+228,C-7f658d3808,2027-02-01T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+229,C-70dfceefd9,2027-02-01T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+230,C-0a332a1a79,2027-02-01T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+231,C-0a603f9e08,2027-02-01T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+232,C-89896c190d,2027-02-01T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+233,C-4f67b93868,2027-02-02T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+234,C-0a32ce0115,2027-02-02T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+235,C-57b03b7bfb,2027-02-02T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+236,C-5b66615587,2027-02-03T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+237,C-77fe62b0ab,2027-02-03T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+238,C-45cc754fb3,2027-02-03T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+239,C-dc05b8b0a7,2027-02-03T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+240,C-647cc45c36,2027-02-03T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+241,C-ac717d815a,2027-02-03T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+242,C-6c8defc8f9,2027-02-03T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+243,C-9842eb4a6a,2027-02-04T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+244,C-caa6fe1ac2,2027-02-04T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+245,C-22eac9d645,2027-02-04T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+246,C-6b229a567c,2027-02-04T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+247,C-340f4d84f5,2027-02-04T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+248,C-f2122aa2fa,2027-02-04T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+249,C-57e68e7ae0,2027-02-04T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+250,C-1ddefa67cf,2027-02-05T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+251,C-4795f401fe,2027-02-05T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+252,C-48aa6be451,2027-02-05T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+253,C-9c6c0d4ee9,2027-02-05T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+254,C-7d153377f4,2027-02-05T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+255,C-ecab628f10,2027-02-05T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+256,C-27f4e72920,2027-02-06T17:00:00,email,E4,Checkliste: So vergleichen Sie Solar-Angebote,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+257,C-055df38c50,2027-02-06T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+258,C-8046505beb,2027-02-07T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+259,C-3448685ee9,2027-02-07T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+260,C-0a603f9e08,2027-02-07T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+261,C-89896c190d,2027-02-07T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+262,C-4f67b93868,2027-02-08T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+263,C-0a32ce0115,2027-02-08T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+264,C-49690422f5,2027-02-08T17:00:00,email,T3,Fragen zu Ihrem Angebot?,Art. 6(1)(b) GDPR,
+265,C-57b03b7bfb,2027-02-08T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+266,C-5b66615587,2027-02-09T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+267,C-45cc754fb3,2027-02-09T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+268,C-dc05b8b0a7,2027-02-09T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+269,C-6c8defc8f9,2027-02-09T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+270,C-9842eb4a6a,2027-02-10T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+271,C-caa6fe1ac2,2027-02-10T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+272,C-6b229a567c,2027-02-10T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+273,C-340f4d84f5,2027-02-10T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+274,C-36b3f64f1a,2027-02-10T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Sabine?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+275,C-57e68e7ae0,2027-02-10T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth087?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+276,C-1ddefa67cf,2027-02-11T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+277,C-7d153377f4,2027-02-11T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+278,C-b74837c6ff,2027-02-11T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth028?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+279,C-f222b91f41,2027-02-11T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth051?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+280,C-fbd600ad80,2027-02-11T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth075?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+281,C-45cc754fb3,2027-02-11T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth082?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+282,C-27f4e72920,2027-02-12T17:00:00,email,E5,"30 Minuten, Ihre Zahlen, kein Druck",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+283,C-1ea727f029,2027-02-12T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth001?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+284,C-f8e0e95140,2027-02-12T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth005?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+285,C-f763c0a7eb,2027-02-12T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth055?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+286,C-f1744925ef,2027-02-12T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth090?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+287,C-70dfceefd9,2027-02-13T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth013?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+288,C-0a332a1a79,2027-02-13T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth103?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+289,C-ac717d815a,2027-02-16T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth071?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+290,C-647cc45c36,2027-02-16T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth112?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+291,C-f2122aa2fa,2027-02-17T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth032?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+292,C-4795f401fe,2027-02-17T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth053?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+293,C-6c8defc8f9,2027-02-17T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth058?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+294,C-055df38c50,2027-02-18T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth069?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+295,C-ecab628f10,2027-02-18T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth072?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+296,C-394172ed4e,2027-02-18T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth099?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+297,C-0a603f9e08,2027-02-19T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth023?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+298,C-0a32ce0115,2027-02-20T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth026?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+299,C-89896c190d,2027-02-20T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth091?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+300,C-3448685ee9,2027-02-20T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth098?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+301,C-4f67b93868,2027-02-20T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth105?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+302,C-5b66615587,2027-02-21T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth008?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+303,C-57b03b7bfb,2027-02-21T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth114?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+304,C-340f4d84f5,2027-02-22T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth014?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+305,C-9842eb4a6a,2027-02-22T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth030?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+306,C-caa6fe1ac2,2027-02-22T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth085?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+307,C-6b229a567c,2027-02-22T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth108?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+308,C-7d153377f4,2027-02-23T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth050?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+309,C-36b3f64f1a,2027-02-24T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+310,C-57e68e7ae0,2027-02-24T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+311,C-27f4e72920,2027-02-24T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth022?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+312,C-77fe62b0ab,2027-02-24T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth078?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+313,C-b74837c6ff,2027-02-25T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+314,C-f222b91f41,2027-02-25T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+315,C-fbd600ad80,2027-02-25T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+316,C-45cc754fb3,2027-02-25T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+317,C-1ea727f029,2027-02-26T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+318,C-f8e0e95140,2027-02-26T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+319,C-f763c0a7eb,2027-02-26T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+320,C-f1744925ef,2027-02-26T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+321,C-9c6c0d4ee9,2027-02-26T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth007?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+322,C-70dfceefd9,2027-02-27T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+323,C-0a332a1a79,2027-02-27T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+324,C-22eac9d645,2027-02-27T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth062?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+325,C-ac717d815a,2027-03-02T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+326,C-647cc45c36,2027-03-02T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+327,C-f2122aa2fa,2027-03-03T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+328,C-4795f401fe,2027-03-03T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+329,C-6c8defc8f9,2027-03-03T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+330,C-8046505beb,2027-03-03T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth017?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+331,C-dc05b8b0a7,2027-03-03T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth070?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+332,C-055df38c50,2027-03-04T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+333,C-ecab628f10,2027-03-04T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+334,C-394172ed4e,2027-03-04T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+335,C-0a603f9e08,2027-03-05T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+336,C-7f658d3808,2027-03-05T17:00:00,email,R1,"Sollen wir Ihnen weiter schreiben, Synth018?",Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+337,C-0a32ce0115,2027-03-06T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+338,C-89896c190d,2027-03-06T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+339,C-3448685ee9,2027-03-06T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+340,C-4f67b93868,2027-03-06T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+341,C-5b66615587,2027-03-07T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+342,C-57b03b7bfb,2027-03-07T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+343,C-340f4d84f5,2027-03-08T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+344,C-9842eb4a6a,2027-03-08T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+345,C-caa6fe1ac2,2027-03-08T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+346,C-6b229a567c,2027-03-08T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+347,C-7d153377f4,2027-03-09T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+348,C-27f4e72920,2027-03-10T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+349,C-77fe62b0ab,2027-03-10T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701
+350,C-9c6c0d4ee9,2027-03-12T17:00:00,email,R2,Wir pausieren den Ratgeber für Sie,Art. 6(1)(a) GDPR – consent (DOI),nurture_pv-speicher_all_202701

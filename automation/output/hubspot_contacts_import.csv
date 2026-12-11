@@ -1,0 +1,125 @@
+Email,First Name,Phone Number,Postal Code,ew_segment,ew_lead_score,ew_lead_grade,Lead Status,ew_interest,ew_timeline,ew_utm_source,ew_utm_campaign,ew_marketing_consent,ew_data_label
+s1.katrin@example.invalid,Katrin,,14612,new_pv_family,88,A,sales_ready,pv_battery,researching,meta,leads_pv-speicher_bb-ber_202701,true,SYNTHETIC
+s2.thomas@example.invalid,Thomas,+49 89 0000000,82031,independence,99,A,consultation_booked,ems,0_3,google,leads_ems_all_202701,false,SYNTHETIC
+s3.sabine@example.invalid,Sabine,,13465,retrofit,48,C,dormant,battery_retrofit,6_12,google,leads_speicher-nachruesten_all_202701,true,SYNTHETIC
+s4.jonas@example.invalid,Jonas,,22549,new_pv_family,26,D,unsubscribed,unsure,researching,organic,,false,SYNTHETIC
+synth000@example.invalid,Synth000,,14469,new_pv_family,54,B,nurturing,unsure,researching,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth001@example.invalid,Synth001,+49 30 0000000,21075,new_pv_family,55,B,dormant,pv_battery,6_12,paid_social,ew_meta_prospecting_leads,true,SYNTHETIC
+synth002@example.invalid,Synth002,,82031,retrofit,55,B,nurturing,battery_retrofit,0_3,paid_search,ew_search_speicher-nachruesten_all,false,SYNTHETIC
+synth003@example.invalid,Synth003,,15711,new_pv_family,47,C,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth004@example.invalid,Synth004,,21075,retrofit,69,B,nurturing,battery_retrofit,3_6,paid_search,ew_search_speicher-nachruesten_all,false,SYNTHETIC
+synth005@example.invalid,Synth005,,16321,new_pv_family,49,C,dormant,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth006@example.invalid,Synth006,,85579,independence,57,B,nurturing,ems,6_12,email,nurture,false,SYNTHETIC
+synth007@example.invalid,Synth007,,22359,retrofit,44,C,inactive,ems,researching,paid_search,ew_search_ems-unabhaengigkeit_all,true,SYNTHETIC
+synth008@example.invalid,Synth008,,15711,new_pv_family,40,C,inactive,unsure,researching,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth009@example.invalid,Synth009,,16321,new_pv_family,54,B,nurturing,pv_battery,researching,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth010@example.invalid,Synth010,+49 30 0000000,82319,retrofit,65,B,nurturing,battery_retrofit,6_12,direct,(direct),false,SYNTHETIC
+synth011@example.invalid,Synth011,+49 30 0000000,16321,independence,57,B,nurturing,pv_battery,3_6,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth012@example.invalid,Synth012,,25421,new_pv_family,58,B,nurturing,unsure,0_3,referral,referral_programme,false,SYNTHETIC
+synth013@example.invalid,Synth013,+49 30 0000000,81477,new_pv_family,56,B,inactive,pv_battery,6_12,paid_social,ew_meta_retargeting,true,SYNTHETIC
+synth014@example.invalid,Synth014,,16321,independence,44,C,inactive,pv_battery,6_12,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth015@example.invalid,Synth015,,12623,new_pv_family,50,B,nurturing,unsure,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth016@example.invalid,Synth016,,85579,independence,66,B,nurturing,pv_battery,6_12,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth017@example.invalid,Synth017,+49 30 0000000,81477,new_pv_family,37,C,inactive,pv_battery,researching,paid_social,ew_meta_prospecting_leads,true,SYNTHETIC
+synth018@example.invalid,Synth018,,82031,retrofit,53,B,inactive,pv_battery,0_3,paid_search,ew_search_pv-speicher_generic_hh-muc,true,SYNTHETIC
+synth019@example.invalid,Synth019,+49 30 0000000,15711,new_pv_family,66,B,nurturing,pv_battery,3_6,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth020@example.invalid,Synth020,+49 30 0000000,25421,new_pv_family,56,B,nurturing,unsure,3_6,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth021@example.invalid,Synth021,,15711,retrofit,63,B,nurturing,battery_retrofit,3_6,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth022@example.invalid,Synth022,+49 30 0000000,14469,retrofit,33,C,inactive,battery_retrofit,6_12,direct,(direct),true,SYNTHETIC
+synth023@example.invalid,Synth023,,14612,new_pv_family,35,C,inactive,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth024@example.invalid,Synth024,,15711,new_pv_family,55,B,nurturing,pv_battery,3_6,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth025@example.invalid,Synth025,,16321,new_pv_family,77,A,sales_ready,pv_battery,0_3,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth026@example.invalid,Synth026,+49 30 0000000,14469,retrofit,56,B,inactive,battery_retrofit,3_6,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth027@example.invalid,Synth027,,82031,new_pv_family,66,B,nurturing,pv_battery,3_6,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth028@example.invalid,Synth028,,13591,retrofit,49,C,dormant,ems,6_12,paid_search,ew_search_speicher-nachruesten_all,true,SYNTHETIC
+synth029@example.invalid,Synth029,+49 30 0000000,82031,retrofit,65,B,nurturing,battery_retrofit,researching,organic_search,organic,false,SYNTHETIC
+synth030@example.invalid,Synth030,,14612,new_pv_family,52,B,inactive,pv_battery,0_3,organic_search,organic,true,SYNTHETIC
+synth031@example.invalid,Synth031,+49 30 0000000,81477,independence,71,A,sales_ready,unsure,3_6,organic_search,organic,true,SYNTHETIC
+synth032@example.invalid,Synth032,,12623,retrofit,42,C,inactive,ems,researching,paid_social,ew_meta_retargeting,true,SYNTHETIC
+synth033@example.invalid,Synth033,,82319,retrofit,72,A,nurturing,pv_battery,3_6,organic_search,organic,false,SYNTHETIC
+synth034@example.invalid,Synth034,,15711,new_pv_family,60,B,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth035@example.invalid,Synth035,,25421,new_pv_family,41,C,nurturing,pv_battery,3_6,paid_social,ew_meta_education_traffic,false,SYNTHETIC
+synth036@example.invalid,Synth036,,81477,retrofit,69,B,nurturing,battery_retrofit,3_6,paid_search,ew_search_speicher-nachruesten_all,false,SYNTHETIC
+synth037@example.invalid,Synth037,,14612,independence,70,A,sales_ready,pv_battery,3_6,referral,referral_programme,true,SYNTHETIC
+synth038@example.invalid,Synth038,,22359,independence,59,B,nurturing,unsure,researching,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth039@example.invalid,Synth039,+49 30 0000000,13591,independence,41,C,nurturing,ems,6_12,organic_search,organic,false,SYNTHETIC
+synth040@example.invalid,Synth040,,82319,new_pv_family,57,B,nurturing,unsure,0_3,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth041@example.invalid,Synth041,,82319,independence,64,B,nurturing,pv_battery,researching,paid_social,ew_meta_education_traffic,false,SYNTHETIC
+synth042@example.invalid,Synth042,,22359,new_pv_family,30,C,nurturing,unsure,researching,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth043@example.invalid,Synth043,,82319,new_pv_family,52,B,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_hh-muc,false,SYNTHETIC
+synth044@example.invalid,Synth044,,82319,new_pv_family,60,B,nurturing,pv_battery,6_12,paid_social,ew_meta_retargeting,false,SYNTHETIC
+synth045@example.invalid,Synth045,,13591,new_pv_family,44,C,nurturing,pv_battery,researching,organic_search,organic,false,SYNTHETIC
+synth046@example.invalid,Synth046,+49 30 0000000,14612,new_pv_family,55,B,nurturing,unsure,6_12,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth047@example.invalid,Synth047,+49 30 0000000,12623,independence,70,A,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth048@example.invalid,Synth048,,85579,retrofit,74,A,sales_ready,battery_retrofit,0_3,email,nurture,false,SYNTHETIC
+synth049@example.invalid,Synth049,,21075,retrofit,73,A,sales_ready,ems,0_3,paid_search,ew_search_ems-unabhaengigkeit_all,false,SYNTHETIC
+synth050@example.invalid,Synth050,,16321,new_pv_family,59,B,inactive,pv_battery,3_6,referral,referral_programme,true,SYNTHETIC
+synth051@example.invalid,Synth051,,81477,retrofit,53,B,dormant,pv_battery,6_12,paid_search,ew_search_ems-unabhaengigkeit_all,true,SYNTHETIC
+synth052@example.invalid,Synth052,,22359,new_pv_family,66,B,nurturing,pv_battery,6_12,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth053@example.invalid,Synth053,,22359,retrofit,59,B,inactive,pv_battery,3_6,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth054@example.invalid,Synth054,+49 30 0000000,13465,retrofit,68,B,nurturing,unsure,3_6,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth055@example.invalid,Synth055,,85579,new_pv_family,50,B,dormant,pv_battery,6_12,organic_search,organic,true,SYNTHETIC
+synth056@example.invalid,Synth056,,82031,new_pv_family,67,B,nurturing,pv_battery,3_6,organic_search,organic,false,SYNTHETIC
+synth057@example.invalid,Synth057,,15711,independence,44,C,nurturing,pv_battery,6_12,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth058@example.invalid,Synth058,+49 30 0000000,82319,new_pv_family,71,A,inactive,pv_battery,6_12,paid_social,ew_meta_prospecting_leads,true,SYNTHETIC
+synth059@example.invalid,Synth059,+49 30 0000000,21075,new_pv_family,67,B,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_hh-muc,false,SYNTHETIC
+synth060@example.invalid,Synth060,,14469,new_pv_family,58,B,nurturing,unsure,6_12,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth061@example.invalid,Synth061,+49 30 0000000,14612,new_pv_family,68,B,nurturing,pv_battery,6_12,organic_search,organic,false,SYNTHETIC
+synth062@example.invalid,Synth062,+49 30 0000000,82319,new_pv_family,52,B,inactive,unsure,6_12,paid_search,ew_search_speicher-nachruesten_all,true,SYNTHETIC
+synth063@example.invalid,Synth063,,16321,new_pv_family,54,B,nurturing,unsure,6_12,organic_search,organic,false,SYNTHETIC
+synth064@example.invalid,Synth064,+49 30 0000000,21075,independence,77,A,sales_ready,pv_battery,3_6,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth065@example.invalid,Synth065,,22549,retrofit,69,B,nurturing,battery_retrofit,3_6,email,nurture,false,SYNTHETIC
+synth066@example.invalid,Synth066,,82031,new_pv_family,49,C,nurturing,pv_battery,researching,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth067@example.invalid,Synth067,,14612,retrofit,69,B,nurturing,ems,0_3,paid_search,ew_search_speicher-nachruesten_all,true,SYNTHETIC
+synth068@example.invalid,Synth068,,16321,retrofit,59,B,nurturing,pv_battery,3_6,paid_search,ew_search_speicher-nachruesten_all,false,SYNTHETIC
+synth069@example.invalid,Synth069,,16321,independence,54,B,inactive,pv_battery,6_12,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth070@example.invalid,Synth070,+49 30 0000000,82031,retrofit,48,C,inactive,ems,researching,paid_search,ew_search_speicher-nachruesten_all,true,SYNTHETIC
+synth071@example.invalid,Synth071,,22549,retrofit,19,D,inactive,battery_retrofit,researching,organic_search,organic,true,SYNTHETIC
+synth072@example.invalid,Synth072,,82319,new_pv_family,30,C,inactive,pv_battery,6_12,paid_social,ew_meta_prospecting_leads,true,SYNTHETIC
+synth073@example.invalid,Synth073,,25421,retrofit,52,B,nurturing,battery_retrofit,researching,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth074@example.invalid,Synth074,+49 30 0000000,81477,retrofit,79,A,sales_ready,unsure,0_3,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth075@example.invalid,Synth075,+49 30 0000000,22549,retrofit,34,C,dormant,unsure,researching,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth076@example.invalid,Synth076,,81477,new_pv_family,72,A,nurturing,pv_battery,3_6,paid_search,ew_search_pv-speicher_generic_hh-muc,false,SYNTHETIC
+synth077@example.invalid,Synth077,,21075,independence,68,B,nurturing,ems,3_6,paid_search,ew_search_ems-unabhaengigkeit_all,false,SYNTHETIC
+synth078@example.invalid,Synth078,+49 30 0000000,14612,independence,23,D,inactive,ems,researching,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth079@example.invalid,Synth079,,12623,new_pv_family,59,B,nurturing,pv_battery,3_6,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth080@example.invalid,Synth080,,13591,new_pv_family,69,B,nurturing,pv_battery,3_6,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth081@example.invalid,Synth081,,13465,new_pv_family,60,B,nurturing,pv_battery,6_12,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth082@example.invalid,Synth082,+49 30 0000000,25421,new_pv_family,57,B,dormant,pv_battery,3_6,paid_social,ew_meta_retargeting,true,SYNTHETIC
+synth083@example.invalid,Synth083,+49 30 0000000,16321,new_pv_family,65,B,nurturing,pv_battery,6_12,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth084@example.invalid,Synth084,,22359,independence,47,C,nurturing,unsure,3_6,paid_social,ew_meta_education_traffic,false,SYNTHETIC
+synth085@example.invalid,Synth085,,12623,retrofit,56,B,inactive,battery_retrofit,6_12,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth086@example.invalid,Synth086,,13591,independence,64,B,nurturing,unsure,3_6,organic_search,organic,false,SYNTHETIC
+synth087@example.invalid,Synth087,,14469,retrofit,66,B,dormant,pv_battery,6_12,organic_search,organic,true,SYNTHETIC
+synth088@example.invalid,Synth088,+49 30 0000000,16321,new_pv_family,67,B,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth089@example.invalid,Synth089,+49 30 0000000,12623,retrofit,70,A,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth090@example.invalid,Synth090,+49 30 0000000,14612,retrofit,55,B,dormant,battery_retrofit,6_12,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth091@example.invalid,Synth091,+49 30 0000000,25421,new_pv_family,51,B,inactive,pv_battery,3_6,paid_search,ew_search_brand_de,true,SYNTHETIC
+synth092@example.invalid,Synth092,,14469,retrofit,33,C,nurturing,ems,6_12,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth093@example.invalid,Synth093,,21075,retrofit,53,B,nurturing,battery_retrofit,researching,organic_search,organic,false,SYNTHETIC
+synth094@example.invalid,Synth094,+49 30 0000000,13465,new_pv_family,51,B,nurturing,pv_battery,3_6,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth095@example.invalid,Synth095,+49 30 0000000,81477,independence,70,A,nurturing,ems,6_12,paid_social,ew_meta_retargeting,false,SYNTHETIC
+synth096@example.invalid,Synth096,,85579,new_pv_family,67,B,nurturing,pv_battery,6_12,paid_search,ew_search_pv-speicher_generic_hh-muc,false,SYNTHETIC
+synth097@example.invalid,Synth097,,82319,new_pv_family,62,B,nurturing,pv_battery,researching,organic_search,organic,false,SYNTHETIC
+synth098@example.invalid,Synth098,,25421,new_pv_family,31,C,inactive,unsure,researching,organic_search,organic,true,SYNTHETIC
+synth099@example.invalid,Synth099,+49 30 0000000,25421,new_pv_family,25,D,inactive,pv_battery,6_12,organic_search,organic,true,SYNTHETIC
+synth100@example.invalid,Synth100,+49 30 0000000,22549,independence,75,A,sales_ready,pv_battery,3_6,paid_social,ew_meta_retargeting,false,SYNTHETIC
+synth101@example.invalid,Synth101,+49 30 0000000,21075,retrofit,74,A,sales_ready,battery_retrofit,3_6,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth102@example.invalid,Synth102,+49 30 0000000,14612,retrofit,75,A,sales_ready,ems,0_3,paid_social,ew_meta_retargeting,false,SYNTHETIC
+synth103@example.invalid,Synth103,+49 30 0000000,13591,independence,54,B,inactive,ems,3_6,paid_search,ew_search_pv-speicher_generic_bb-ber,true,SYNTHETIC
+synth104@example.invalid,Synth104,,13591,new_pv_family,77,A,sales_ready,pv_battery,0_3,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth105@example.invalid,Synth105,+49 30 0000000,16321,new_pv_family,48,C,inactive,pv_battery,6_12,organic_search,organic,true,SYNTHETIC
+synth106@example.invalid,Synth106,,13465,new_pv_family,66,B,nurturing,pv_battery,3_6,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth107@example.invalid,Synth107,+49 30 0000000,22549,retrofit,66,B,nurturing,battery_retrofit,6_12,paid_search,ew_search_brand_de,false,SYNTHETIC
+synth108@example.invalid,Synth108,+49 30 0000000,14612,new_pv_family,38,C,inactive,unsure,researching,paid_social,ew_meta_prospecting_leads,true,SYNTHETIC
+synth109@example.invalid,Synth109,,14612,retrofit,52,B,nurturing,battery_retrofit,researching,organic_search,organic,false,SYNTHETIC
+synth110@example.invalid,Synth110,,14469,new_pv_family,56,B,nurturing,pv_battery,researching,paid_search,ew_search_pv-speicher_generic_bb-ber,false,SYNTHETIC
+synth111@example.invalid,Synth111,,13465,new_pv_family,63,B,nurturing,unsure,3_6,organic_search,organic,false,SYNTHETIC
+synth112@example.invalid,Synth112,,14612,retrofit,35,C,inactive,battery_retrofit,3_6,paid_social,ew_meta_education_traffic,true,SYNTHETIC
+synth113@example.invalid,Synth113,,85579,retrofit,69,B,nurturing,battery_retrofit,3_6,email,nurture,false,SYNTHETIC
+synth114@example.invalid,Synth114,+49 30 0000000,82319,retrofit,49,C,inactive,battery_retrofit,3_6,email,nurture,true,SYNTHETIC
+synth115@example.invalid,Synth115,+49 30 0000000,12623,independence,44,C,nurturing,pv_battery,6_12,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth116@example.invalid,Synth116,,82319,independence,66,B,nurturing,pv_battery,6_12,direct,(direct),false,SYNTHETIC
+synth117@example.invalid,Synth117,,82031,new_pv_family,46,C,nurturing,unsure,researching,paid_social,ew_meta_retargeting,false,SYNTHETIC
+synth118@example.invalid,Synth118,,22549,independence,52,B,nurturing,ems,researching,paid_social,ew_meta_prospecting_leads,false,SYNTHETIC
+synth119@example.invalid,Synth119,,21075,new_pv_family,65,B,nurturing,pv_battery,researching,paid_social,ew_meta_retargeting,false,SYNTHETIC

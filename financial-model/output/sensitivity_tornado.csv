@@ -1,0 +1,14 @@
+id,driver,conservative_value,optimistic_value,cohort_contribution_low,cohort_contribution_high,swing,cac_cohort_low_case,cac_cohort_high_case
+A-08,Close rate (contracts ÷ consultations held),0.14,0.25,335919,882713,546794,2430,1361
+A-12,Gross margin on contract value,0.22,0.32,450065,818276,368211,1701,1701
+A-07,Lead → consultation booked,0.25,0.35,441750,762451,320700,2109,1507
+A-05,Blended paid cost per lead,110,70,478665,780790,302125,2017,1483
+A-10,Average contract value (segment mix),15500,19000,525612,725589,199977,1701,1701
+A-06,"Non-paid leads in month 1 (organic, direct, e-mail, referral)",60,100,556684,699454,142770,1845,1596
+A-09,Consultation show rate (held ÷ booked),0.8,0.9,575690,692651,116961,1808,1607
+A-06b,Monthly growth of non-paid leads,0.03,0.08,585681,664112,78431,1788,1651
+A-13,"Cancellations after signing (withdrawal, financing, roof issues)",0.1,0.04,591865,655323,63458,1777,1666
+A-06c,Ceiling for non-paid leads,120,220,617387,634171,16784,1730,1701
+A-11,Lag lead → contract signed,2,1,634171,634171,0,1701,1701
+A-15,Lag contract → installation (revenue recognised),3,2,634171,634171,0,1701,1701
+A-14,Installation capacity,20,30,634171,634171,0,1701,1701
